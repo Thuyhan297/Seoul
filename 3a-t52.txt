@@ -1,0 +1,15 @@
+# Tên bài: 5과 말하기 2 · 입어 보고 살걸 그랬어요
+# Mô tả: 서울대 한국어 3A · 5과 · Track 52 · 직원 & 유진
+# Ngữ pháp: 3a-g50 | 3a-g51
+# Vị trí: 직원 38 12 | 유진 63 8
+
+직원: 어서 오세요. 뭘 도와 드릴까요? | Xin mời vào. Tôi có thể giúp gì ạ? @3.69-6.26
+유진: 어제 가방을 사 갔는데 집에 가서 보니까 여기 얼룩이 있어요. | Hôm qua tôi mua túi mang về, về nhà xem thì thấy chỗ này có vết bẩn. @6.92-12.37
+직원: 정말 죄송합니다. 다른 걸로 교환해 드리겠습니다. 잠시만 기다려 주세요. | Thật xin lỗi chị. Tôi sẽ đổi cho chị cái khác. Chị đợi một chút ạ. @13.04-18.91
+유진: 네, 알겠어요. | Vâng, được ạ. @19.56-21.15
+직원: 고객님, 확인해 보니 회색밖에 안 남았는데 이거{라도|2-2} 드릴까요? | Thưa chị, tôi kiểm tra thì chỉ còn màu xám thôi, tôi đưa chị cái này được không ạ? @22.79-28.82
+유진: 회색은 마음에 안 들어요. 그냥 환불해 주세요. | Tôi không thích màu xám. Cứ hoàn tiền cho tôi đi. @29.45-33.97
+직원: 네, 알겠습니다. 현금으로 결제하셨어요? | Vâng, được ạ. Chị thanh toán bằng tiền mặt ạ? @34.59-38.22
+유진: 아니요, 카드로 했어요. | Không, tôi trả bằng thẻ. @38.85-40.77
+직원: 그럼 영수증과 결제한 카드를 같이 주세요. 카드 결제를 취소해 드리겠습니다. | Vậy chị đưa giúp hóa đơn và thẻ đã thanh toán. Tôi sẽ hủy giao dịch thẻ cho chị. @41.46-48.06
+유진: 여기 있어요. 어제 살 때 잘 보고 {살걸|2-1}……. | Đây ạ. Biết thế hôm qua lúc mua xem kỹ rồi mới mua… @48.70-52.63

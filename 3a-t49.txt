@@ -1,0 +1,13 @@
+# Tên bài: 5과 말하기 1 · 입어 보고 살걸 그랬어요
+# Mô tả: 서울대 한국어 3A · 5과 · Track 49 · 마리코 & 히엔
+# Ngữ pháp: 3a-g47 | 3a-g48
+# Vị trí: 마리코 26 28 | 히엔 62 3
+
+마리코: 청바지 새로 샀나 봐요. 정말 예쁘네요. | Chắc em mới mua quần bò nhỉ. Đẹp thật đấy. @3.70-7.49
+히엔: 인터넷 쇼핑몰에서 싸게 샀어요. | Em mua rẻ trên mạng ạ. @8.11-10.57
+마리코: 이런 청바지가 요즘 유행이라서 나도 살까 생각 중이었는데……. 입어 보니까 어때요? | Kiểu quần bò này dạo này đang mốt nên chị cũng đang định mua… Mặc thử thấy thế nào? @11.23-17.22
+히엔: 사진만 보고 샀는데 받아 보니 마음에 안 들어요. 그래서 반품{할까 말까 하고|1-1} 있어요. | Em chỉ xem ảnh rồi mua, nhận hàng thấy không ưng. Nên đang phân vân có trả lại hay không. @17.85-24.92
+마리코: 아니, 왜요? 길이도 적당하고 색깔도 예쁜데요. | Ơ, sao vậy? Độ dài vừa phải, màu cũng đẹp mà. @25.56-29.66
+히엔: 입어 보니까 너무 꽉 끼는 것 같아요. | Mặc thử thấy hình như chật quá. @30.34-33.48
+마리코: 그래요? 그럼 한 치수 더 큰 걸로 교환하{지그래요|1-2}? | Vậy à? Thế sao không đổi sang cỡ lớn hơn một số? @34.13-38.82
+히엔: 아무래도 그래야겠어요. | Chắc em phải làm vậy thôi. @39.48-41.43

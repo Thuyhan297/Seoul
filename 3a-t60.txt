@@ -1,0 +1,13 @@
+# Tên bài: 6과 말하기 1 · 일요일에는 아무 약속도 없어요
+# Mô tả: 서울대 한국어 3A · 6과 · Track 60 · 유진 & 알리
+# Ngữ pháp: 3a-g58 | 3a-g59
+# Vị trí: 유진 37 22 | 알리 59 15
+
+유진: 알리 씨, 아랍어를 전공하는 친구가 있는데 언어 교환을 하고 싶대요. | Anh Ali, tôi có người bạn học chuyên ngành tiếng Ả Rập, bạn ấy muốn trao đổi ngôn ngữ. @3.71-9.59
+알리: 그래요? 잘됐네요. 저한테 좀 소개해 주세요. | Vậy à? Hay quá. Giới thiệu cho tôi với. @10.22-14.47
+유진: 그럼 이번 주말에 만날래요? 토요일 오후에 시간 돼요? | Vậy cuối tuần này gặp nhé? Chiều thứ bảy anh có rảnh không? @15.14-19.47
+알리: 토요일은 안 되는데요. 동아리 모임이 있{거든요|1-1}. 일요일은 어때요? 그날은 {아무|1-2} 약속{도|1-2} 없어요. | Thứ bảy thì không được. Vì tôi có buổi họp câu lạc bộ. Chủ nhật thì sao? Hôm đó tôi không có hẹn gì cả. @20.10-28.00
+유진: 좋아요. 그럼 일요일 오후 3시로 정해요. 장소는 강남역이 어때요? | Được. Vậy hẹn 3 giờ chiều chủ nhật. Địa điểm ở ga Gangnam thì sao? @28.68-35.14
+알리: 지난번에 만난 데 말이지요? 거긴 좀 붐비던데……. | Chỗ lần trước mình gặp ấy à? Chỗ đó hơi đông… @35.78-40.12
+유진: 강남역이 좀 붐비기는 하지만 근처에 괜찮은 카페가 많아요. 일단 지하철역에서 만나서 약속 장소로 같이 갈까요? | Ga Gangnam đông thì có đông, nhưng gần đó có nhiều quán cà phê được lắm. Trước tiên gặp ở ga tàu điện rồi cùng đến chỗ hẹn nhé? @40.74-50.51
+알리: 네, 그게 좋겠어요. | Vâng, thế là tốt nhất. @51.14-53.16

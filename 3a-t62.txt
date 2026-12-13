@@ -1,0 +1,14 @@
+# Tên bài: 6과 말하기 2 · 일요일에는 아무 약속도 없어요
+# Mô tả: 서울대 한국어 3A · 6과 · Track 62 · 알리 & 유진
+# Ngữ pháp: 3a-g61
+# Vị trí: 알리 24 8 | 유진 75 17
+
+알리: 여보세요? 지금 강남역에 도착했는데 어디 계세요? | Alo? Tôi vừa đến ga Gangnam, chị đang ở đâu? @3.70-8.35
+유진: 전 좀 늦을 것 같으니까 어디 좀 들어가 계세요. 미안해요. | Chắc tôi sẽ đến muộn một chút, anh vào đâu đó ngồi đợi nhé. Xin lỗi anh. @8.99-14.66
+알리: 괜찮아요. 그냥 3번 출구 밖에서 기다리고 있을게요. | Không sao. Tôi cứ đứng đợi ngoài cửa ra số 3. @15.31-19.94
+유진: 그러지 말고 카페에 들어가 계세요. 출구 앞에 편의점이 {보이지요|2-1}? | Đừng thế, anh vào quán cà phê ngồi đi. Trước cửa ra có cửa hàng tiện lợi, anh thấy không? @20.57-26.46
+알리: 네. {보여요|2-1}. 지금 편의점 앞까지 왔어요. | Vâng. Thấy rồi. Tôi đang ở trước cửa hàng tiện lợi. @27.09-31.04
+유진: 편의점 건물 2층에 '책 카페'가 있을 거예요. 거기 책이 많으니까 읽으면서 좀 기다려 주세요. 금방 갈게요. | Tầng 2 tòa nhà có cửa hàng tiện lợi có "quán cà phê sách". Ở đó nhiều sách lắm, anh vừa đọc vừa đợi nhé. Tôi đến ngay. @31.75-41.59
+알리: 그런데 문이 {닫혀|2-1} 있어요. '공사 중'이라고 {쓰여|2-1} 있는데요. | Nhưng cửa đang đóng. Có ghi là "đang sửa chữa". @42.21-46.57
+유진: 그래요? 그 맞은편에도 카페가 하나 있지 않아요? 거기도 분위기 좋아요. | Vậy à? Đối diện đó cũng có một quán cà phê phải không? Quán đó không khí cũng dễ chịu lắm. @47.20-53.46
+알리: 네. 그럼 거기 들어가 있을게요. | Vâng. Vậy tôi vào đó đợi. @54.08-57.19

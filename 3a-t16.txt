@@ -1,0 +1,14 @@
+# Tên bài: 2과 말하기 1 · 방을 바꿔 달라고 해 봐
+# Mô tả: 서울대 한국어 3A · 2과 · Track 16 · 켈리 & 줄리앙
+# Ngữ pháp: 3a-g14 | 3a-g15
+# Vị trí: 켈리 27 28 | 줄리앙 49 22
+
+켈리: 피곤해 보이네요. 눈도 빨개요. | Trông anh mệt mỏi quá. Mắt cũng đỏ nữa. @3.70-7.22
+줄리앙: 네, 요즘 잠을 잘 못 자서 그래요. | Vâng, dạo này tôi ngủ không ngon nên vậy. @7.84-11.91
+켈리: 왜요? 할 일이 많아요? | Sao vậy? Nhiều việc phải làm à? @12.59-15.01
+줄리앙: 그런 건 아니고요. 어제도 룸메이트 때문에 한숨도 못 잤어요. | Không phải thế. Hôm qua cũng vì bạn cùng phòng mà tôi không chợp mắt được chút nào. @15.66-21.24
+켈리: 룸메이트가 어떤데요? | Bạn cùng phòng thế nào? @21.88-23.73
+줄리앙: 매일 새벽에 들어와요. 그리고 눕{자마자|1-1} 코를 골아요. 게다가 밤새도록 시끄럽게 잠꼬대도 해요. | Ngày nào cũng về lúc rạng sáng. Rồi vừa nằm xuống là ngáy. Hơn nữa còn nói mớ ầm ĩ suốt đêm. @24.39-32.68
+켈리: 그거 정말 괴롭겠네요. 저도 기숙사에 살 때 방 친구와 생활 습관이 달라서 많이 힘들었어요. | Chắc khổ lắm nhỉ. Hồi ở ký túc xá, tôi cũng khác thói quen sinh hoạt với bạn cùng phòng nên rất vất vả. @33.31-41.60
+줄리앙: 그래서 어떻게 했어요? | Thế chị đã làm thế nào? @42.24-44.05
+켈리: 기숙사 조교한테 방을 바꿔 {달라고 했어요|1-2}. 줄리앙 씨도 한번 얘기해 보세요. | Tôi đã nhờ trợ giảng ký túc xá đổi phòng cho. Anh Julien cũng thử nói xem. @44.68-50.63

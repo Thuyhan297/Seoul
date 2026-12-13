@@ -1,0 +1,13 @@
+# Tên bài: 1과 말하기 2 · 신입생 환영회를 한다고 해요
+# Mô tả: 서울대 한국어 3A · 1과 · Track 08 · 정우 & 유진
+# Ngữ pháp: 3a-g06 | 3a-g07
+# Vị trí: 유진 38 12 | 정우 63 16
+
+정우: 다음 학기에 무슨 강의를 들을까? | Học kỳ sau mình nghe môn gì nhỉ? @3.70-6.48
+유진: 김현 선생님의 '한국 문화'라는 강의가 좋{대|2-2}. | Nghe nói môn "Văn hóa Hàn Quốc" của thầy Kim Hyeon hay lắm. @7.12-11.20
+정우: 나도 그 수업이 인기가 많{다고 들었어|2-1}. | Tớ cũng nghe nói môn đó được nhiều người thích. @11.83-15.08
+유진: 그러면 수강 신청하기가 어렵지 않을까? | Thế thì đăng ký môn học có khó không nhỉ? @15.72-19.62
+정우: 응, 그 수업 수강 신청하기가 하늘의 별 따기{래|2-2}. | Ừ, nghe nói đăng ký môn đó khó như hái sao trên trời. @20.28-25.22
+유진: 또 무슨 과목을 들으면 좋을까? | Còn nên học môn nào nữa nhỉ? @25.85-28.59
+정우: 선배가 외국어 수업을 하나쯤 들으면 좋다고 해서 난 중국어를 들어 볼까 해. | Anh khóa trên bảo nên học một môn ngoại ngữ nên tớ định học thử tiếng Trung. @29.25-36.09
+유진: 그럼 나는 독일어를 신청해야겠다. | Vậy tớ phải đăng ký tiếng Đức mới được. @36.72-39.87

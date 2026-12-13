@@ -1,0 +1,13 @@
+# Tên bài: 1과 말하기 1 · 신입생 환영회를 한다고 해요
+# Mô tả: 서울대 한국어 3A · 1과 · Track 05 · 유진 & 알리
+# Ngữ pháp: 3a-g03 | 3a-g04
+# Vị trí: 유진 31 23 | 알리 64 6
+
+유진: 알리 씨, 게시판 봤어요? | Ali, anh xem bảng thông báo chưa? @3.69-6.50
+알리: 아직 안 봤는데, 왜요? | Tôi chưa xem, sao vậy? @7.14-9.28
+유진: 우리 대학 신입생 환영회를 {한다고 해요|1-1}. | Nghe nói trường mình tổ chức tiệc chào đón tân sinh viên. @9.96-12.89
+알리: 그래요? 언제 하는데요? | Vậy à? Tổ chức khi nào? @13.54-16.18
+유진: 이번 주 금요일 저녁 6시예요. | 6 giờ tối thứ sáu tuần này. @16.82-19.53
+알리: 유진 씨도 신입생 환영회에 참석할 거예요? | Chị Yujin cũng tham dự tiệc chào đón tân sinh viên à? @20.19-23.57
+유진: 네, 선배들도 많이 오고 교수님도 오실 {거라고 해요|1-1}. 여러 사람들과 인사할 수 있는 좋은 기회일 것 같아요. | Vâng, nghe nói nhiều anh chị khóa trên sẽ đến và cả giáo sư cũng đến. Chắc là cơ hội tốt để chào hỏi nhiều người. @24.28-33.82
+알리: 그럼 저도 꼭 가{야겠네요|1-2}. | Vậy tôi cũng phải đi mới được. @34.47-37.03
