@@ -1,0 +1,3 @@
+# ShadowRoleplaySeoul
+
+Luyện shadowing và role-play với hội thoại sách 서울대 한국어 2B, 3A, 3B…

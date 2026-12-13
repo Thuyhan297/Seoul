@@ -1,0 +1,53 @@
+# Tên bài: 18과 말하기 · 흥부와 놀부 (연극)
+# Mô tả: 서울대 한국어 4B · 18과 · Track 84 · Kịch "Heungbu và Nolbu" — vai: 해설자, 흥부, 놀부, 흥부 아내, 놀부 아내, 아이들, 제비 (phần đầu là giọng nam đọc tên vở kịch và nhân vật; lời chỉ dẫn sân khấu trong ngoặc không đọc)
+# Ngữ pháp: 4b-g82 | 4b-g83
+# Vị trí: 안내 12 4 | 해설자 31 4 | 흥부 50 4 | 흥부아내 69 4 | 놀부 88 4 | 놀부아내 15 19 | 제비 38 19 | 흥부와아내 62 19 | 흥부가족 85 19 | 흥부아이1 15 34 | 흥부아이2 38 34 | 흥부아이3 62 34 | 흥부아이들 85 34
+
+안내: 흥부와 놀부. 때, 옛날. 곳, 어느 마을. 나오는 사람, 흥부, 흥부 아내, 흥부 아이 1, 2, 3, 놀부, 놀부 아내, 제비, 해설자. | Heungbu và Nolbu. Thời gian: ngày xưa. Địa điểm: một ngôi làng. Nhân vật: Heungbu, vợ Heungbu, con Heungbu 1, 2, 3, Nolbu, vợ Nolbu, chim én, người dẫn chuyện. @3.70-22.85
+해설자: 옛날 어느 마을에 흥부와 놀부 두 형제가 살고 있었습니다. 형 놀부는 마음씨가 고약했지만 동생 흥부는 마음씨가 착했습니다. 아버지가 돌아가시자 욕심 많은 놀부는 부모님이 물려주신 재산을 모두 차지해 버렸습니다. 그래도 흥부는 아무 불평 없이 놀부네 집에서 온갖 일을 도우며 살았습니다. | Ngày xưa ở một ngôi làng có hai anh em Heungbu và Nolbu. Anh Nolbu tâm địa độc ác còn em Heungbu thì hiền lành. Khi cha mất, Nolbu tham lam chiếm hết tài sản cha mẹ để lại. Dù vậy Heungbu không một lời than phiền, sống ở nhà Nolbu và giúp đủ mọi việc. @23.50-49.80
+놀부: 네 이놈 흥부야, 너는 언제까지 내 집에서 살 생각이냐? 자식을 아홉이나 두고서 우리 집에 붙어살다니 참 뻔뻔하기도 하구나. | Thằng Heungbu kia, mày định sống ở nhà tao đến bao giờ? Có tận chín đứa con mà còn bám nhà tao, thật trơ trẽn. @50.46-64.26
+흥부: 잘못했습니다, 형님. 이제 아이들을 데리고 따로 나가서 살겠습니다. 그동안 먹여 주고 재워 주셔서 감사합니다. 이제부터는 제 힘으로 살아 보겠습니다. | Em có lỗi, anh ơi. Giờ em sẽ dẫn các con ra ở riêng. Cảm ơn anh thời gian qua đã cho ăn cho ở. Từ nay em sẽ tự sống bằng sức mình. @64.31-77.81
+해설자: 놀부는 흥부 가족을 내쫓아 버렸습니다. 흥부는 가족들을 데리고 집을 나와 산 아래 오두막집을 짓고 살게 되었습니다. | Nolbu đuổi gia đình Heungbu đi. Heungbu dẫn gia đình rời nhà, dựng túp lều dưới chân núi mà sống. @78.82-89.00
+흥부아이1: 아버지, 배가 고파요. 쌀밥 좀 실컷 먹어 봤으면……. | Cha ơi, con đói. Giá mà được ăn cơm trắng no nê… @89.94-96.25
+흥부아이2: 뜨끈뜨끈한 국에 밥 좀 말아 먹어 봤으면……. 배가 고파 죽겠어요. | Giá mà được chan cơm vào bát canh nóng hổi… Con đói muốn chết. @96.90-104.17
+흥부아이3: 밥은 그만두고 이 자루 같은 옷이나 좀 벗었으면……. 서로 딱 붙어 있으니 답답해 죽을 거 같아요. | Cơm thì thôi, giá mà cởi được bộ áo như cái bao này… Dính chặt vào nhau ngột ngạt muốn chết. @104.87-114.40
+흥부: 여보, 아이들이 배가 고파서 저렇게 졸라 {대니|1-1} 형님 댁에 가서 먹을 것 좀 얻어 와야겠어요. | Mình ơi, các con đói cứ nằng nặc đòi thế kia, tôi phải sang nhà anh xin ít đồ ăn. @115.03-123.34
+흥부아내: 가지 마세요. 또 야단만 맞을 거예요. | Đừng đi. Lại bị mắng thôi. @124.00-127.73
+흥부: 걱정 말아요. 설마 형님이 동생을 모른 척 하겠어요? 내가 얼른 다녀올게요. | Đừng lo. Lẽ nào anh lại làm ngơ em mình? Tôi đi nhanh rồi về. @128.38-135.36
+해설자: 그래서 흥부는 놀부 집을 찾아 갔습니다. | Thế là Heungbu tìm đến nhà Nolbu. @136.26-139.53
+흥부: 형님, 아이들이 배가 고파 그러니 먹을 것 좀 주세요. 나중에 꼭 갚겠습니다. | Anh ơi, các cháu đói, anh cho em ít đồ ăn. Sau này em nhất định sẽ trả. @140.47-148.17
+놀부: 뭐? 먹을 것을 달라고? 먹을 게 없으면 부지런히 일을 할 생각을 해야지. | Gì? Xin đồ ăn à? Không có gì ăn thì phải nghĩ đến chuyện chăm chỉ làm việc chứ. @148.61-156.56
+흥부: 아이고, 형님. 왜 이러십니까? 애들이 배고프다고 하도 졸라 {대서|1-1} 왔습니다. 제발 먹을 것 좀 주세요. | Ôi anh ơi, sao anh lại thế? Bọn trẻ cứ kêu đói nằng nặc mãi nên em mới đến. Xin anh cho ít đồ ăn. @157.20-165.66
+놀부아내: 아니, 여기가 어디라고 와서 먹을 걸 달라고 해요? | Ơ hay, đây là chỗ nào mà dám đến xin ăn hả? @166.34-173.11
+흥부: 아이고, 형수님, 고맙습니다. 우리 형수님은 마음도 넓으시지요. 괜찮으시면 그 주걱으로 이 오른쪽 뺨도 좀 때려 주세요. 우리 아이들도 좀 먹이게요. | Ôi chị dâu, cảm ơn chị. Chị dâu em thật rộng lượng. Nếu được chị lấy cái muôi đó đánh nốt má phải em với, để em cho các cháu ăn. @173.70-185.82
+놀부아내: 뭐라고요? 얼른 이 집에서 나가지 못해요? 지금까지 살면서 먹여준 밥만 해도 어딘데 고마운 줄은 모르고 또 도와 달라는 거예요? | Cái gì? Còn không mau ra khỏi nhà này? Cơm nuôi bao lâu nay còn chưa đủ sao, không biết ơn lại còn xin giúp nữa à? @186.15-197.10
+해설자: 흥부는 할 수 없이 쫓겨나서 터덜터덜 집으로 돌아왔습니다. 얼마 후 추운 겨울이 지나고 따뜻한 봄이 왔습니다. 흥부네 집 처마에는 제비들이 찾아와 집을 짓고 살고 있었습니다. | Heungbu đành bị đuổi ra, lê bước về nhà. Ít lâu sau mùa đông lạnh qua đi, mùa xuân ấm áp đến. Dưới mái hiên nhà Heungbu, chim én đến làm tổ. @198.20-214.27
+제비: 지지배배! 지지배배! | Chíp chíp! Chíp chíp! @214.73-217.23
+흥부아이1: 아버지, 얼른 와 보세요. 제비가 뱀을 피하려다가 떨어져서 다쳤어요. | Cha ơi, mau ra xem. Con én tránh con rắn bị rơi xuống, bị thương rồi. @217.84-223.86
+흥부: 아이고, 저런, 쯧쯧쯧, 다리가 부러졌나 보구나. 걱정 마라. 내가 얼른 낫게 해 줄 테니. 자, 약을 바르고 헝겊으로 잘 묶어 주었으니 이제 괜찮을 거다. | Ôi, tội nghiệp, chậc chậc, chắc gãy chân rồi. Đừng lo, ta sẽ chữa cho mau lành. Nào, bôi thuốc rồi buộc vải cẩn thận rồi, giờ sẽ ổn thôi. @224.25-242.26
+제비: 지지배배! 지지배배! | Chíp chíp! Chíp chíp! @242.61-245.64
+흥부가족: 그래, 얼른 나아라. | Ừ, mau lành nhé. @246.38-249.46
+해설자: 여름이 지나고 가을이 되어 제비는 훨훨 날아 고향으로 돌아갔습니다. 그리고 다음 해 봄, 제비가 다시 흥부네 집을 찾아왔습니다. | Hè qua thu đến, chim én bay vút về quê. Rồi mùa xuân năm sau, chim én lại tìm đến nhà Heungbu. @250.49-262.26
+제비: 지지배배! 지지배배! | Chíp chíp! Chíp chíp! @263.77-266.65
+흥부아이2: 아버지, 제비가 돌아왔어요. 작년에 다리를 다쳤던 제비인가 봐요. | Cha ơi, chim én về rồi. Hình như là con én năm ngoái bị thương ở chân. @267.28-273.20
+흥부아내: 정말, 아직도 다리에 헝겊이 묶여 있네. 그런데 입에 뭘 물고 있는데. | Đúng thật, chân vẫn còn buộc vải. Mà nó đang ngậm gì trong miệng kìa. @273.86-281.90
+제비: 지지배배! 지지배배! | Chíp chíp! Chíp chíp! @282.35-286.99
+흥부: 아니, 이건 박 씨잖아. | Ơ, đây là hạt bầu mà. @287.16-288.91
+흥부아내: 정말 박 씨네요. 먹을 것도 없는데 얼른 심어 봅시다. | Đúng là hạt bầu. Đằng nào cũng chẳng có gì ăn, mau trồng thử đi. @289.40-295.00
+해설자: 흥부와 아내는 정성스럽게 박 씨를 땅에 심었습니다. 그런데 흥부와 아내가 박 씨를 심자마자 신기한 일이 벌어졌습니다. 지붕 위에 둥근 박이 주렁주렁 열린 것입니다. | Heungbu và vợ chăm chút trồng hạt bầu xuống đất. Nhưng vừa trồng xong thì chuyện lạ xảy ra: trên mái nhà quả bầu tròn trĩu trịt. @296.04-311.21
+흥부와아내: 아니, 이럴 수가……. | Ơ, sao lại thế này… @312.07-314.59
+흥부아내: 벌써 싹이 나오는데요. | Đã nảy mầm rồi kìa. @314.82-316.77
+흥부: 아니, 벌써 꽃이 피잖아요. | Ơ, hoa đã nở rồi kìa. @317.11-320.09
+흥부아내: 벌써 박이 세 통이나 열렸어요. 배가 고프다고 아이들이 계속 졸라 {댔는데|1-1} 이 박을 잘라서 죽을 끓여 먹이면 되겠어요. | Đã ra tận ba quả bầu rồi. Bọn trẻ cứ kêu đói đòi mãi, bổ quả bầu này nấu cháo cho chúng ăn là được. @320.48-330.31
+흥부: 얘들아, 톱을 가져와라. | Các con, mang cưa ra đây. @330.90-333.30
+흥부아이들: 네, 아버지. | Vâng, thưa cha. @333.35-334.72
+흥부가족: 슬근슬근 톱질하세. 슬근슬근 톱질하세. | Cưa nào cưa đều tay. Cưa nào cưa đều tay. @334.92-341.07
+흥부: 아니, 이게 웬 보물이야. | Ơ, châu báu ở đâu thế này. @341.14-343.70
+흥부아내: 그러게요. 이게 무슨 일이에요? 여보, 그럴 게 아니라 다른 박도 한번 잘라봅시다. | Phải đấy. Chuyện gì thế này? Mình ơi, đừng đứng đó, bổ thử quả khác xem. @344.03-354.44
+흥부가족: 슬근슬근 톱질하세. 슬근슬근 톱질하세. | Cưa nào cưa đều tay. Cưa nào cưa đều tay. @354.84-360.99
+흥부아내: 아니, 이게 웬 돈이야. | Ơ, tiền ở đâu ra thế này. @361.06-363.39
+흥부아이들: 엄마, 여기 돈 좀 봐요. 우리는 이제 부자예요. 나머지 박도 잘라 봐요. | Mẹ ơi, nhìn tiền này. Giờ mình giàu rồi. Bổ nốt quả còn lại đi. @363.95-373.43
+흥부가족: 슬근슬근 톱질하세. 슬근슬근 톱질하세. | Cưa nào cưa đều tay. Cưa nào cưa đều tay. @373.96-380.11
+흥부가족: 아니, 이건 비단이잖아. | Ơ, đây là lụa mà. @380.18-382.59
+해설자: 놀랍게도 흥부네 가족이 박을 자를 때마다 보물{이며|1-2} 돈{이며|1-2} 온갖 귀한 물건이 계속 쏟아져 나왔습니다. 그래서 흥부네는 하루아침에 부자가 되었습니다. 이 소식을 듣고 욕심 많은 놀부가 한걸음에 달려 왔습니다. | Thật kỳ lạ, mỗi lần nhà Heungbu bổ bầu thì nào châu báu, nào tiền, đủ thứ đồ quý cứ tuôn ra. Thế là nhà Heungbu giàu lên chỉ sau một đêm. Nghe tin, Nolbu tham lam chạy một mạch đến. @382.68-404.48
+놀부: 흥부야, 이리 나와 봐라. 형님이 왔다. | Heungbu à, ra đây xem nào. Anh đến rồi đây. @405.45-409.51

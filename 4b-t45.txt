@@ -1,0 +1,14 @@
+# Tên bài: 14과 말하기 · 숫자의 세계
+# Mô tả: 서울대 한국어 4B · 14과 · Track 45 · 샤오밍 & 히엔
+# Ngữ pháp: 4b-g43 | 4b-g44 | 4b-g46 | 4b-g47
+# Vị trí: 샤오밍 44 18 | 히엔 69 3
+
+샤오밍: 다음 달에 버스 요금이 8.5%나 인상될 거라는데요. | Nghe nói tháng sau giá vé xe buýt sẽ tăng tận 8,5%. @3.70-8.99
+히엔: 8.5%요? 그럼 얼마가 인상되는 거예요? | 8,5% á? Vậy là tăng bao nhiêu tiền? @9.67-14.49
+샤오밍: 거리{에 따라|1-1} 요금이 다르기는 하지만 한 170원 정도 오르나 봐요. | Giá vé khác nhau tùy quãng đường nhưng có vẻ tăng khoảng 170 won. @15.13-20.97
+히엔: 꽤 많이 오르는데요. 매일 버스를 두 번 타니까 한 달이면 만 원이 더 들겠어요. | Tăng khá nhiều nhỉ. Ngày nào em cũng đi xe buýt hai lần nên một tháng sẽ tốn thêm 10.000 won. @21.64-29.03
+샤오밍: 그러니까요. 요즘 환율이 떨어져서 생활비도 모자라는데 걱정이에요. | Đúng vậy. Dạo này tỷ giá giảm, tiền sinh hoạt đã thiếu rồi, lo quá. @29.65-36.40
+히엔: 그런데 버스 요금은 왜 자꾸 오른대요? | Mà sao giá vé xe buýt cứ tăng mãi vậy? @37.08-40.59
+샤오밍: 물가가 인상{된 데다가|1-2} 최근에는 기름값까지 올라서 버스 회사들도 사정이 안 좋은가 봐요. | Vật giá tăng, gần đây giá xăng dầu cũng tăng nên chắc các công ty xe buýt cũng khó khăn. @41.21-48.74
+히엔: 버스 요금이 오른다고 버스를 안 탈 수도 없고 걱정이네요. 자전거라도 사서 타고 다닐까요? | Giá vé tăng mà cũng không thể không đi xe buýt, lo thật. Hay mua xe đạp mà đi nhỉ? @49.36-56.68
+샤오밍: 자전거값도 만만치 않을 텐데요. 그냥 좀 씀씀이를 줄이고 아껴 쓰는 수밖에 없어요. | Giá xe đạp cũng không rẻ đâu. Chỉ còn cách giảm chi tiêu và tiết kiệm thôi. @57.34-65.35

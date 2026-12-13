@@ -1,0 +1,14 @@
+# Tên bài: 15과 말하기 · 동물과 식물
+# Mô tả: 서울대 한국어 4B · 15과 · Track 55 · 정우 & 스티븐
+# Ngữ pháp: 4b-g53 | 4b-g54 | 4b-g56 | 4b-g57
+# Vị trí: 정우 30 18 | 스티븐 70 2
+
+정우: 스티븐, 잠깐 할 말이 있는데. | Stephen, tớ có chuyện muốn nói một chút. @3.70-7.04
+스티븐: 왜? 무슨 얘긴데? | Sao? Chuyện gì thế? @7.68-9.48
+정우: 그게 말이야. 우리 집에서 강아지를 키우면 어떨까? 고향에 돌아가는 친구가 있는데 키우던 강아지 때문에 고민을 하더라고. | Chuyện là thế này. Nhà mình nuôi chó con thì sao? Có bạn tớ sắp về quê mà đang băn khoăn vì con chó đang nuôi. @10.12-20.78
+스티븐: 뭐? 우리 집에서 강아지를 키우겠다고? | Gì cơ? Cậu định nuôi chó ở nhà mình á? @21.42-25.05
+정우: 안 될까? 집에 돌아왔을 때 강아지가 반갑게 맞아 주면 기분 좋을 것 같은데. | Không được à? Về nhà mà có chú chó vui mừng đón thì chắc dễ chịu lắm. @25.71-32.37
+스티븐: 그건 좀 그런데. 강아지 배설물이나 털 때문에 집이 지저분해질 거고 강아지가 짖기라도 하면 다른 집에도 방해가 될 거야. | Cái đó hơi... Phân với lông chó sẽ làm nhà bẩn, mà nó sủa thì còn làm phiền nhà khác nữa. @33.01-44.72
+정우: 그건 걱정 마. 내가 알아서 깨끗이 청소도 하고 짖지 않게 훈련도 시킬게. 강아지가 없을 때{만 못하겠지만|1-1} 네 생활에 방해가 안 되도록 노력할게. | Đừng lo. Tớ sẽ tự dọn sạch và huấn luyện để nó không sủa. Chắc không bằng lúc không có chó, nhưng tớ sẽ cố để không làm phiền cậu. @45.47-58.35
+스티븐: 네가 잘 몰라서 그러는데 알게 모르게 돈도 많이 들어갈 거야. | Cậu không biết đấy thôi, sẽ tốn khá nhiều tiền mà mình không để ý đâu. @59.01-64.68
+정우: 그렇게 무조건 부정적으로만 생각{할 게 아니라|1-2} 좋은 점도 생각해 보자. | Đừng chỉ nghĩ tiêu cực như thế, hãy nghĩ cả mặt tốt nữa. @65.32-71.20

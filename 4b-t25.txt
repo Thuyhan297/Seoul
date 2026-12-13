@@ -1,0 +1,13 @@
+# Tên bài: 12과 말하기 · 소중한 환경
+# Mô tả: 서울대 한국어 4B · 12과 · Track 25 · 유진 & 스티븐
+# Ngữ pháp: 4b-g23 | 4b-g24
+# Vị trí: 스티븐 35 2 | 유진 59 11
+
+유진: 스티븐, 뭐 하고 있어? | Stephen, đang làm gì đấy? @3.70-5.90
+스티븐: 휴대폰을 새로 샀는데 사용법을 몰라서 이것저것 해 보고 있는 중이야. | Tớ mới mua điện thoại mà không biết cách dùng nên đang mò thử cái này cái kia. @6.53-12.80
+유진: 휴대폰을 또 바꿨다고? 새로 산 지 일 년도 안 됐잖아. | Lại đổi điện thoại á? Mới mua chưa được một năm mà. @13.43-18.88
+스티븐: 그래도 요즘은 새 휴대폰이 계속 나오니까 조금만 지나면 낡은 것처럼 느껴지더라고. | Nhưng dạo này điện thoại mới ra liên tục nên chỉ một thời gian là thấy cũ rồi. @19.51-27.35
+유진: 아무리 그래도 그렇지. 멀쩡했잖아. 고장 난 것도 아닌데 자꾸 버리고 새로 사는 건 낭비 아니야? | Dù vậy cũng không được. Máy vẫn còn tốt mà. Không hỏng mà cứ vứt đi mua mới chẳng phải lãng phí sao? @28.00-36.27
+스티븐: 멀쩡하지는 않았어. 가끔 인터넷 연결이 안 될 때가 있었거든. 고쳐서 쓰{려다가|1-1} 싸게 나온 제품이 있어서 산 거야. 너무 그러지 마. | Đâu có còn tốt. Thỉnh thoảng không kết nối mạng được. Tớ định sửa để dùng tiếp, nhưng có sản phẩm ra giá rẻ nên mua. Đừng nói thế mà. @36.91-48.89
+유진: 새것만 좋아해서 쓰던 물건을 자꾸 버리면 쓰레기가 계속 늘어나게 되잖아. 그러다가 나중에는 우리가 쓰레기 더미 속에서 살아야 {할지도 몰라|1-2}. | Chỉ thích đồ mới rồi cứ vứt đồ cũ đi thì rác sẽ ngày càng nhiều. Rồi sau này có khi mình phải sống giữa đống rác đấy. @49.55-61.35
+스티븐: 그래, 알았어. 앞으로 쓸 수 있는 물건은 고쳐서 쓰도록 노력할게. | Ừ, biết rồi. Từ giờ đồ nào còn dùng được tớ sẽ cố sửa để dùng. @61.99-68.61

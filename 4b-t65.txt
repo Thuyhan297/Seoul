@@ -1,0 +1,14 @@
+# Tên bài: 16과 말하기 · 과학의 신비
+# Mô tả: 서울대 한국어 4B · 16과 · Track 65 · 유진 & 스티븐
+# Ngữ pháp: 4b-g63 | 4b-g64 | 4b-g66 | 4b-g67
+# Vị trí: 유진 30 25 | 스티븐 52 22
+
+유진: 와, 하늘의 별 좀 봐. 예쁘다. | Oa, nhìn sao trên trời kìa. Đẹp quá. @3.70-8.14
+스티븐: 정말 별이 참 많네. 그런데 저 우주의 끝은 어디일까? | Nhiều sao thật. Nhưng tận cùng của vũ trụ kia là ở đâu nhỉ? @8.80-15.23
+유진: 우주의 끝? 갑자기 우주에 대해 관심이 생긴 거야? | Tận cùng vũ trụ? Tự nhiên cậu quan tâm đến vũ trụ à? @15.86-20.43
+스티븐: 아니, 관심이 생겼{다기보다는|1-1} 얼마 전에 읽은 잡지 기사가 생각나서 그래. 과학자들은 우주의 끝이 있을 거라고 하더라고. | Không, không hẳn là quan tâm mà tớ nhớ đến bài báo đọc cách đây không lâu. Các nhà khoa học bảo vũ trụ có tận cùng đấy. @21.08-32.23
+유진: {설마|1-2} 우주가 끝이 {있겠어|1-2}? 우주는 끝없이 이어져 있다고 들은 것 같은데. | Lẽ nào vũ trụ lại có tận cùng? Tớ nghe nói vũ trụ trải dài vô tận mà. @32.87-40.10
+스티븐: 그렇지 않은가 봐. 과학자들의 연구에 의하면 우주는 끝이 있고 지금도 계속 그 크기가 커지고 있대. | Hình như không phải. Theo nghiên cứu của các nhà khoa học thì vũ trụ có tận cùng và đến giờ vẫn đang tiếp tục giãn nở. @40.72-49.95
+유진: 그래? 그럼 끝이 어디라는 거야? | Vậy à? Thế tận cùng là ở đâu? @50.59-53.98
+스티븐: 그건 아직 밝혀지지 않았어. 지금의 기술로는 그 끝을 알기는 어려운가 봐. 하지만 계속 커진다는 것은 끝이 있다는 말 아니겠어? | Điều đó vẫn chưa được làm rõ. Với công nghệ hiện nay có vẻ khó biết được tận cùng. Nhưng việc nó cứ lớn dần chẳng phải có nghĩa là có tận cùng sao? @54.60-65.87
+유진: 정말 그럴까? 나는 믿어지지 않는데. | Thật thế à? Tớ thấy khó tin quá. @66.54-70.32

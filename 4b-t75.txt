@@ -1,0 +1,15 @@
+# Tên bài: 17과 말하기 · 만남과 헤어짐
+# Mô tả: 서울대 한국어 4B · 17과 · Track 75 · 민수 & 정호
+# Ngữ pháp: 4b-g73 | 4b-g74 | 4b-g76 | 4b-g77
+# Vị trí: 민수 35 22 | 정호 55 22
+
+민수: 정호야, 오랜만이다. 우리 졸업하고 몇 년 만이지? | Jeongho à, lâu lắm rồi. Tốt nghiệp xong bao nhiêu năm rồi mới gặp nhỉ? @3.70-8.01
+정호: 거의 십 년 만일걸. | Chắc gần mười năm rồi. @8.66-10.70
+민수: 벌써 시간이 그렇게 지났나? 정말 세월이 빠르다. | Thời gian đã trôi qua lâu thế rồi à? Năm tháng trôi nhanh thật. @11.36-15.57
+정호: 그러게 말이야. 넌 하나도 안 변했네. 그동안 잘 지냈지? | Đúng thế. Cậu chẳng thay đổi gì cả. Thời gian qua sống tốt chứ? @16.20-21.51
+민수: 그냥 회사 다니고 가끔 친구도 만나고 늘 비슷하지, 뭐. 너는 요즘 뭐 하고 지내? | Thì cứ đi làm, thỉnh thoảng gặp bạn bè, lúc nào cũng vậy thôi. Còn cậu dạo này làm gì? @22.16-29.02
+정호: 회사 그만두고 작은 사업을 하고 있는데 내 적성에 맞아서 잘했{다 싶어|1-1}. | Tớ nghỉ công ty rồi đang kinh doanh nhỏ, hợp với sở trường nên thấy mình quyết định đúng. @29.67-35.59
+민수: 잘됐네. 너 학교 다닐 때부터 사업가가 되고 싶다고 했잖아. | Tốt quá. Từ hồi đi học cậu đã nói muốn làm doanh nhân mà. @36.22-41.49
+정호: 그런 걸 다 기억하고 있었어? 역시 넌 기억력이 좋구나. 하긴 예전에도 친구들 전화번호나 생일을 다 기억하고 있어서 친구들이 너한테 물어보{곤 했지|1-2}. | Cậu còn nhớ cả chuyện đó à? Đúng là trí nhớ cậu tốt thật. Hồi trước cậu nhớ hết số điện thoại với sinh nhật của bạn bè nên mọi người hay hỏi cậu. @42.12-55.66
+민수: 지금은 예전만 못해. 이제는 가끔 중요한 일도 잊어버리{곤 해|1-2}. | Giờ không bằng trước nữa. Bây giờ thỉnh thoảng còn quên cả việc quan trọng. @56.33-61.90
+정호: 나도 그래. 그런데 이렇게 만나서 이야기하다 보니까 다시 고등학교 때로 돌아간 것 같다. | Tớ cũng vậy. Nhưng gặp nhau nói chuyện thế này cứ như quay lại thời cấp ba. @62.54-70.16
