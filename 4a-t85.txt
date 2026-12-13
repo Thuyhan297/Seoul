@@ -1,0 +1,15 @@
+# Tên bài: 9과 말하기 · 한국의 대중문화
+# Mô tả: 서울대 한국어 4A · 9과 · Track 85 · 히엔 & 마리코
+# Ngữ pháp: 4a-g83 | 4a-g84 | 4a-g86 | 4a-g87
+# Vị trí: 히엔 48 6 | 마리코 69 10
+
+히엔: 저 어제 이준 봤어요. | Hôm qua em gặp Lee Jun đấy. @3.76-6.19
+마리코: 네? 가수 이준을요? 어디에서요? | Sao? Ca sĩ Lee Jun á? Ở đâu vậy? @6.81-10.93
+히엔: 어제 K-POP 콘서트에 갔다 왔거든요. | Hôm qua em đi xem concert K-POP về mà. @11.57-14.97
+마리코: 와, 거기 갔군요. 직접 보니까 어때요? 방송으로 보는 것보다 훨씬 멋있어요? | Oa, em đi đó à. Gặp trực tiếp thấy thế nào? Đẹp trai hơn xem trên truyền hình nhiều không? @15.63-22.68
+히엔: 그럼요. 정말 꿈만 같았어요. 공연 끝나고 나서 사인도 받았는데요. | Tất nhiên rồi. Như mơ vậy. Biểu diễn xong em còn xin được chữ ký nữa. @23.33-30.26
+마리코: 직접 만난 거예요? | Em gặp trực tiếp à? @30.90-32.71
+히엔: 네, 같이 사진도 찍었어요. | Vâng, còn chụp ảnh cùng nữa. @33.33-36.38
+마리코: 나도 {갔더라면|1-2} 좋았을 텐데……. 공연은 어땠어요? | Giá mà chị cũng đi thì tốt biết mấy… Buổi biểu diễn thế nào? @37.01-41.40
+히엔: 정말 최고였어요! 관객들이 모두 일어나서 다 같이 노래를 따라 불렀어요. | Tuyệt vời nhất luôn! Khán giả đều đứng dậy hát theo cùng nhau. @42.03-48.37
+마리코: 부러워요. 다음에 그런 기회가 생기{거든|1-1} 꼭 저한테도 알려 주세요. | Ghen tị quá. Lần sau có cơ hội như vậy thì nhất định báo cho chị với nhé. @49.02-54.74

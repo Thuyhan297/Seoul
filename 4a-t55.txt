@@ -1,0 +1,15 @@
+# Tên bài: 6과 말하기 · 공연과 축제
+# Mô tả: 서울대 한국어 4A · 6과 · Track 55 · 히엔 & 줄리앙
+# Ngữ pháp: 4a-g53 | 4a-g54 | 4a-g56 | 4a-g57
+# Vị trí: 히엔 50 20 | 줄리앙 70 7
+
+히엔: 소식 들었어요? 이번에 학교 축제에서 외국인 장기 자랑을 한대요. | Anh nghe tin chưa? Nghe nói lần này lễ hội trường có thi tài năng người nước ngoài. @3.72-9.72
+줄리앙: 그래요? 재미있겠는데요. | Vậy à? Chắc vui lắm đây. @10.39-13.05
+히엔: 줄리앙 씨도 한번 참가해 보면 어때요? 노래 실력이 대단하다면서요? | Anh Julien cũng thử tham gia xem sao? Nghe nói anh hát hay lắm mà? @13.69-19.75
+줄리앙: 대단하{기는요|1-1}. 그냥 못 부른다는 소리는 안 들을 정도예요. | Hay gì đâu. Chỉ ở mức không bị chê là hát dở thôi. @20.37-25.65
+히엔: 잘한다고 소문이 났던데요, 뭐. 관심이 있으면 한번 나가 보세요. | Có tiếng là hát hay đấy chứ. Nếu quan tâm thì anh thử tham gia đi. @26.32-32.34
+줄리앙: 글쎄요. 괜히 웃음거리가 될까 봐서요. | Chà. Tôi sợ lại thành trò cười thôi. @32.95-37.02
+히엔: 외국에서 이런 대회에 나가 보는 것도 좋은 추억이잖아요. 무대에서 사람들한테 박수를 받으면 정말 신이 날 거 같지 않아요? | Ở nước ngoài mà được tham gia cuộc thi thế này cũng là kỷ niệm đẹp mà. Được mọi người vỗ tay trên sân khấu chẳng phải sẽ phấn khích lắm sao? @37.64-46.83
+줄리앙: 한번 생각해 볼게요. 그런데 어떤 노래를 불러야 하는 거예요? | Để tôi suy nghĩ đã. Mà phải hát bài như thế nào? @47.54-53.40
+히엔: 발라드{든지|1-2} 댄스곡{이든지|1-2} 상관없대요. | Nghe nói ballad hay nhạc dance đều được. @54.07-59.29
+줄리앙: 그래요? 그럼 한번 나가 볼까요? | Vậy à? Thế thì thử tham gia nhỉ? @60.05-62.77

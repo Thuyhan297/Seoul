@@ -1,0 +1,13 @@
+# Tên bài: 3과 말하기 · 스포츠의 세계
+# Mô tả: 서울대 한국어 4A · 3과 · Track 25 · 유진 & 알리
+# Ngữ pháp: 4a-g23 | 4a-g24 | 4a-g26 | 4a-g27
+
+유진: 어제 축구 경기를 했다면서요? 어떻게 됐어요? | Nghe nói hôm qua có trận bóng đá à? Kết quả thế nào? @3.69-7.79
+알리: 아쉽게도 우리 팀이 졌어요. | Tiếc là đội mình thua rồi. @8.42-10.99
+유진: 왜요? 경기해 {보나 마나|1-1} 서울대가 이길 거라고 자신만만해 했잖아요. | Sao vậy? Anh tự tin lắm, bảo chẳng cần đá cũng biết Đại học Seoul thắng mà. @11.62-17.42
+알리: 사실 전반전까지는 2대 1로 우리 팀이 이기고 있었거든요. | Thật ra đến hết hiệp một đội mình vẫn đang thắng 2-1 đấy. @18.05-22.72
+유진: 처음엔 잘했네요. | Lúc đầu đá tốt nhỉ. @23.38-25.16
+알리: 그런데 후반전에서 한국대학교가 두 골을 넣어서 한 골 차이로 졌어요. | Nhưng sang hiệp hai, Đại học Hàn Quốc ghi hai bàn nên mình thua cách biệt một bàn. @25.80-31.96
+유진: 어휴, 아깝게 졌네요. | Ôi, thua tiếc quá. @32.64-35.75
+알리: 맞아요. 이길 수도 있었는데 우리 팀 선수 한 명이 반칙을 해서 퇴장 당하{는 바람에|1-2} 지고 말았어요. | Đúng vậy. Đáng lẽ có thể thắng, nhưng một cầu thủ đội mình phạm lỗi bị đuổi khỏi sân nên cuối cùng thua mất. @36.38-45.06
+유진: 아, 그래서 그렇게 됐군요. | À, ra là vì thế. @45.73-49.28

@@ -1,0 +1,14 @@
+# Tên bài: 1과 말하기 · 적성과 진로
+# Mô tả: 서울대 한국어 4A · 1과 · Track 05 · 유진 & 히엔
+# Ngữ pháp: 4a-g03 | 4a-g04 | 4a-g06 | 4a-g07
+# Vị trí: 유진 38 20 | 히엔 60 22
+
+유진: 히엔 씨, 오래간만이에요. | Hiền ơi, lâu rồi không gặp. @3.71-6.37
+히엔: 아, 유진 씨, 잘 지냈어요? | À, chị Yujin, chị khỏe không? @7.00-10.05
+유진: 네, 어제 교수님한테 들었는데 한국학과에 합격{했다면서요|1-1}? | Ừ, hôm qua chị nghe giáo sư nói, nghe bảo em đỗ khoa Hàn Quốc học rồi à? @10.70-16.38
+히엔: 네, 떨어질 줄 알았는데 붙었어요. | Vâng, em tưởng trượt rồi, ai ngờ lại đỗ. @17.06-20.56
+유진: 정말 축하해요. 꼭 가고 싶어 하더니 결국 해냈군요. | Chúc mừng em thật đấy. Em muốn vào lắm mà, cuối cùng cũng làm được rồi. @21.19-25.91
+히엔: 고마워요. 하지만 한국어를 잘 못해서 강의를 잘 못 알아들을까 봐 고민이에요. | Cảm ơn chị. Nhưng em không giỏi tiếng Hàn nên lo không nghe hiểu được bài giảng. @26.56-33.94
+유진: 걱정하지 마세요. 히엔 씨는 언어에 소질이 있잖아요. | Đừng lo. Em có năng khiếu ngôn ngữ mà. @34.60-39.11
+히엔: 그럴까요? 지내{다 보면|1-2} 적응하겠죠? | Vậy ạ? Sống một thời gian chắc sẽ quen nhỉ? @39.76-43.54
+유진: 그럼요. 지금처럼 열심히 하{다 보면|1-2} 금방 적응하게 될 거예요. | Tất nhiên. Cứ chăm chỉ như bây giờ thì em sẽ nhanh chóng thích nghi thôi. @44.19-49.63
