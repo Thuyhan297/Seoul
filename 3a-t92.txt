@@ -1,0 +1,13 @@
+# Tên bài: 9과 말하기 1 · 한글날에 대해 들어 봤어요?
+# Mô tả: 서울대 한국어 3A · 9과 · Track 92 · 지연 & 켈리
+# Ngữ pháp: 3a-g90 | 3a-g91
+# Vị trí: 지연 34 15 | 켈리 68 9
+
+지연: 모레가 벌써 6월 6일이네요. | Ngày kia đã là mùng 6 tháng 6 rồi nhỉ. @3.70-6.56
+켈리: 빨간색으로 표시된 걸 보니 공휴일인가 봐요. 무슨 특별한 날이에요? | Thấy được đánh dấu màu đỏ, chắc là ngày nghỉ lễ. Là ngày gì đặc biệt vậy? @7.25-12.51
+지연: 현충일이에요. 나라{를 위해|1-1} 싸우다가 돌아가신 분들을 기억하{기 위해|1-1} {만들어진|1-2} 날이지요. | Là ngày Tưởng niệm. Ngày được lập ra để tưởng nhớ những người đã hy sinh khi chiến đấu vì đất nước. @13.15-19.75
+켈리: 그렇군요. 한국에서는 현충일을 어떻게 기념해요? | Ra vậy. Ở Hàn Quốc kỷ niệm ngày này thế nào? @20.40-24.78
+지연: 기념식도 하고 집집마다 국기를 달아요. 그리고 오전 10시에 1분 동안 묵념을 해요. | Có lễ kỷ niệm và nhà nào cũng treo quốc kỳ. Rồi 10 giờ sáng mọi người mặc niệm trong 1 phút. @25.44-33.22
+켈리: 우리나라에도 비슷한 기념일이 있어요. | Nước tôi cũng có ngày kỷ niệm tương tự. @33.85-36.84
+지연: 그래요? 몇 월 며칠이에요? | Vậy à? Là ngày nào? @37.50-39.98
+켈리: 4월 25일인데 그날 군인들이 거리에서 행진을 해요. | Là ngày 25 tháng 4, hôm đó các quân nhân diễu hành trên đường phố. @40.63-45.39

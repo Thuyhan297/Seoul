@@ -1,0 +1,17 @@
+# Tên bài: 9과 말하기 2 · 한글날에 대해 들어 봤어요?
+# Mô tả: 서울대 한국어 3A · 9과 · Track 95 · 사회자 & 히엔
+# Ngữ pháp: 3a-g93 | 3a-g94
+# Vị trí: 사회자 44 12 | 히엔 72 6
+
+사회자: 여러분, 안녕하십니까? | Xin chào quý vị. @3.70-5.40
+사회자: 비가 오{는데도 불구하고|2-1} 한글날 기념 글짓기 대회에 참석해 주셔서 감사합니다. | Cảm ơn quý vị dù trời mưa vẫn đến tham dự cuộc thi viết văn kỷ niệm ngày Hangul. @5.89-12.06
+사회자: 오늘의 주제는 '나의 한국 생활'이었습니다. | Chủ đề hôm nay là "Cuộc sống của tôi ở Hàn Quốc". @12.54-16.25
+사회자: 수상자는 한국에서 만난 친구들{에 대해서|2-2} 쓴 응웬 히엔 씨입니다. | Người đoạt giải là Nguyễn Hiền, với bài viết về những người bạn gặp ở Hàn Quốc. @16.90-23.24
+사회자: 히엔 씨, 축하합니다. 수상 소감을 말씀해 주시겠습니까? | Chúc mừng Hiền. Xin mời bạn phát biểu cảm nghĩ khi nhận giải. @23.88-28.57
+히엔: 먼저, 바쁜{데도 불구하고|2-1} 응원하러 와 준 친구들에게 고맙다고 말하고 싶습니다. | Trước hết, tôi muốn cảm ơn các bạn dù bận rộn vẫn đến cổ vũ. @29.27-42.20
+히엔: 처음 한국에 왔을 때 한국말을 못해서 많이 힘들었습니다. | Khi mới đến Hàn Quốc, tôi không nói được tiếng Hàn nên rất vất vả. @42.88-47.74
+히엔: 한국 문화를 몰라서 실수도 많이 했습니다. | Vì không hiểu văn hóa Hàn Quốc nên tôi cũng mắc nhiều lỗi. @48.37-51.80
+히엔: 그때 친구들의 위로와 격려가 저에게 큰 힘이 되었습니다. | Khi đó, sự an ủi và động viên của các bạn đã tiếp thêm cho tôi rất nhiều sức mạnh. @52.44-57.74
+히엔: 그리고 제가 한국어로 글을 쓸 수 있게 도와주신 선생님께도 진심으로 감사드립니다. | Và tôi cũng xin chân thành cảm ơn thầy cô đã giúp tôi có thể viết văn bằng tiếng Hàn. @58.37-65.18
+히엔: 마지막으로 저보다 한국어를 잘하는 친구들이 많아서 상을 받을 줄 몰랐는데 이렇게 좋은 상을 주셔서 정말 감사합니다. | Cuối cùng, có nhiều bạn giỏi tiếng Hàn hơn tôi nên tôi không ngờ được nhận giải, cảm ơn vì đã trao cho tôi giải thưởng ý nghĩa thế này. @65.84-75.61
+히엔: 앞으로도 열심히 노력하겠습니다. | Từ nay về sau tôi sẽ tiếp tục cố gắng. @75.67-78.68

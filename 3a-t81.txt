@@ -1,0 +1,14 @@
+# Tên bài: 8과 말하기 1 · 교통사고가 났다고요?
+# Mô tả: 서울대 한국어 3A · 8과 · Track 81 · 줄리앙 & 켈리
+# Ngữ pháp: 3a-g79 | 3a-g80
+# Vị trí: 줄리앙 32 11 | 켈리 70 18
+
+줄리앙: 아키라 씨가 어제 집에 가{다가|1-1} 교통사고가 났대요. | Nghe nói hôm qua anh Akira đang về nhà thì bị tai nạn giao thông. @3.70-7.73
+켈리: 네? 교통사고가 {났다고요|1-2}? 어떻게 하{다가|1-1} 사고가 났대요? | Sao? Bị tai nạn giao thông á? Đang làm gì mà bị tai nạn vậy? @8.40-13.31
+줄리앙: 버스에서 내리{다가|1-1} 오토바이에 치였대요. | Nghe nói đang xuống xe buýt thì bị xe máy tông. @13.94-17.19
+켈리: 그래서 많이 다쳤대요? | Thế có bị thương nặng không? @17.83-20.02
+줄리앙: 네, 다리가 부러졌나 봐요. | Vâng, hình như bị gãy chân. @20.64-23.10
+켈리: 어느 병원이에요? 한번 가 봐야겠어요. | Bệnh viện nào vậy? Tôi phải đến thăm mới được. @23.73-27.08
+줄리앙: 오늘은 계속 검사를 받아야 하니까 오지 말라고 했어요. | Anh ấy bảo hôm nay phải kiểm tra liên tục nên đừng đến. @27.75-32.02
+켈리: 그래요? 그럼 내일 같이 문병 갈래요? | Vậy à? Thế mai mình cùng đi thăm bệnh nhé? @32.67-36.46
+줄리앙: 네, 좋아요. | Vâng, được. @37.09-38.30
