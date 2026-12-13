@@ -1,0 +1,13 @@
+# Tên bài: 14과 말하기 1 · 나이가 들면 들수록 고향이 그리워져요
+# Mô tả: 서울대 한국어 3B · 14과 · Track 48 · 줄리앙 & 아버지
+# Ngữ pháp: 3b-g46 | 3b-g47
+# Vị trí: 줄리앙 24 1 | 아버지 34 1
+
+줄리앙: 아버지, 여기가 전에 말씀드렸던 청계천이에요. | Bố ơi, đây là suối Cheonggyecheon con đã kể với bố trước đây. @3.69-8.67
+아버지: 여기가 청계천이라고? {하도|1-1} 많이 변{해서|1-1} 어디가 어딘지 모르겠다. | Đây là Cheonggyecheon à? Thay đổi nhiều quá nên bố chẳng biết đâu vào đâu nữa. @9.29-15.65
+줄리앙: 그렇게 많이 달라졌어요? | Thay đổi nhiều đến thế ạ? @16.29-18.13
+아버지: 예전에 여긴 자동차가 다니던 도로였어. | Ngày xưa chỗ này là con đường xe ô tô chạy. @18.78-22.65
+줄리앙: 여기가 도로였다고요? 저는 상상이 잘 안 돼요. 근데 어머니하고 처음 만{났던|1-2} 곳이 이 근처라고 하셨지요? | Chỗ này từng là đường á? Con không tưởng tượng nổi. Mà bố bảo chỗ bố gặp mẹ lần đầu ở gần đây phải không ạ? @23.29-33.21
+아버지: 응, 그땐 이 주변이 다 서점이었는데 가게들이 사라져서 못 찾겠다. | Ừ, hồi đó quanh đây toàn hiệu sách, giờ các cửa hàng biến mất cả nên bố không tìm ra. @33.85-40.69
+줄리앙: 저기 들어가서 좀 물어보고 올까요? | Con vào đằng kia hỏi thử nhé? @41.33-43.87
+아버지: 그게 좋겠다. 서울은 올 때마다 정말 몰라보게 달라지는구나. | Thế cũng được. Seoul cứ mỗi lần đến lại thay đổi đến không nhận ra. @44.51-50.11

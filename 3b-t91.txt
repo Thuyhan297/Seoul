@@ -1,0 +1,48 @@
+# Tên bài: 18과 읽고 말하기 · 거울
+# Mô tả: 서울대 한국어 3B · 18과 · Track 91 · Kịch: 해설, 농부, 농부 아내, 가게 주인, 어머니, 아버지
+# Ngữ pháp: 3b-g89 | 3b-g90
+# Vị trí: 농부 56 33 | 농부아내 73 26
+
+해설: 거울 | Cái gương @3.69-4.59
+해설: 때, 옛날. 곳, 서울의 시장, 시골집. | Thời gian: ngày xưa. Địa điểm: chợ ở Seoul, nhà ở quê. @5.35-11.37
+해설: 나오는 사람, 농부, 농부의 아내, 농부의 아버지, 농부의 어머니, 가게 주인. | Nhân vật: người nông dân, vợ người nông dân, bố người nông dân, mẹ người nông dân, ông chủ cửa hàng. @12.14-20.91
+해설: 일. 집 마루, 밤. | Cảnh 1. Hiên nhà, ban đêm. (Hai vợ chồng ngồi ngoài hiên ngắm trăng trò chuyện.) @22.53-25.34
+농부아내: 여보, 이번에 서울 가면 빗 좀 사다 주세요. | Mình ơi, lần này lên Seoul thì mua giúp em cái lược nhé. @25.58-28.81
+농부: 빗? 어떻게 생긴 걸로 살까요? | Lược à? Mua cái trông thế nào? @29.46-32.33
+농부아내: 저기 저 반달처럼 생긴 게 좋겠어요. | Cái hình giống vầng trăng khuyết đằng kia là được. @33.00-36.47
+농부: 알았어요. 일이 끝나면 시장에 가서 하나 사 올게요. | Biết rồi. Xong việc tôi sẽ ra chợ mua một cái về. @37.09-41.75
+해설: 이. 집 마당, 아침. | Cảnh 2. Sân nhà, buổi sáng. @43.41-45.45
+농부: 달, 달, 달 모양이라고 그랬지? 알았어요. 그럼 갔다 올게요. | Trăng, trăng, hình mặt trăng đúng không? Biết rồi. Vậy tôi đi đây. @45.45-52.30
+농부아내: 조심해서 다녀오세요. | Mình đi cẩn thận nhé. @52.98-54.95
+농부아내: 서울에는 예쁜 여자가 많다는데 우리 남편에게 아무 일도 없어야 할 텐데……. | Nghe nói ở Seoul nhiều cô gái đẹp lắm, mong chồng mình không có chuyện gì… @56.09-62.62
+해설: 삼. 시장의 어떤 가게 앞. | Cảnh 3. Trước một cửa hàng ở chợ. (Trên trời trăng rằm đang lên.) @64.27-66.33
+농부: 달처럼 생긴 걸 사 오라고 했는데……. 아, 이게 달처럼 동그랗게 생겼네. 아저씨, 이 동그란 물건이 뭐예요? 여자들이 쓰는 거 맞아요? | Vợ bảo mua cái gì trông như mặt trăng… À, cái này tròn như mặt trăng này. Ông chủ ơi, cái đồ tròn tròn này là gì vậy? Có phải đồ phụ nữ dùng không? @66.33-79.85
+가게주인: 아, 이거요? 거울이라는 건데 아주 신기해요. | À, cái này à? Gọi là gương, thần kỳ lắm. @80.53-85.64
+가게주인: 한번 보세요. | Anh xem thử đi. @86.08-87.17
+농부: 거울요? 어디 좀 봐요. | Gương à? Đâu cho xem nào. @87.83-90.74
+농부: 아니, 이 속에 웬 남자가 있네요. 이 사람이 누구예요? | Ơ kìa, trong này có người đàn ông nào đấy. Người này là ai vậy? @91.71-96.29
+가게주인: 그 사람이 바로 손님이에요. | Người đó chính là anh đấy. @96.91-99.33
+농부: 네? 이게 제 얼굴이란 말이에요? | Sao? Ý ông là đây là mặt tôi à? @100.06-103.79
+가게주인: 그렇{다니까요|1-1}. 손님 얼굴이 그렇게 생겼어요. | Đã bảo là đúng mà. Mặt anh trông như thế đấy. @104.42-108.70
+농부: 내가 이렇게 생겼다니……. 참 신기하네. | Mặt mình trông thế này cơ à… Thần kỳ thật. @109.34-113.52
+가게주인: 싸게 드릴 테니까 하나 사세요. | Tôi bán rẻ cho, anh mua một cái đi. @114.16-116.94
+농부: 그럼 하나 주세요. | Vậy cho tôi một cái. @117.59-119.67
+가게주인: 깨지기 쉬우니까 조심해서 잘 가져가세요. | Dễ vỡ lắm nên anh mang về cẩn thận nhé. @120.43-124.06
+농부: 네, 많이 파세요. | Vâng, chúc ông buôn may bán đắt. @124.70-127.12
+해설: 사. 집 안방. | Cảnh 4. Phòng trong. (Vợ đang ngủ, chồng lấy gương giấu trong tủ ra ngắm.) @128.79-130.84
+농부: 이거 정말 신기하네. 내 얼굴을 볼 수 있다니. 며칠 후면 아내 생일이니까 선물로 줘야겠다. 그때까지 몰래 숨겨 둬야지. | Cái này thần kỳ thật. Có thể nhìn thấy mặt mình. Mấy hôm nữa là sinh nhật vợ, phải tặng làm quà mới được. Đến lúc đó phải giấu kỹ đã. @130.84-146.53
+농부아내: 여보! 당신 지금 뭐하고 있어요? 당신은 내가 자는 줄 알았지요? 당신이 날마다 그걸 보고 혼자 좋아해서 오늘은 내가 자는 척하고 있었어요. 도대체 그게 뭐예요? 나도 좀 봐요. | Mình ơi! Mình đang làm gì đấy? Mình tưởng em ngủ rồi phải không? Ngày nào mình cũng nhìn cái đó rồi cười một mình, nên hôm nay em giả vờ ngủ đấy. Rốt cuộc đó là cái gì vậy? Cho em xem với. @148.20-164.79
+농부: 아니, 아니, 이거 아무것도 아니에요. 아무것도 아니{라니까|1-1}! | Không, không, cái này chẳng có gì đâu. Đã bảo không có gì mà! @166.39-170.76
+농부아내: 아니, 이건 젊은 여자 아니에요? 당신이 서울에서 여자를 데리고 와서 이 속에 숨겨 놓았군요. 아이고, 이럴 수가! | Ơ kìa, đây chẳng phải là cô gái trẻ sao? Mình dẫn một cô gái từ Seoul về rồi giấu trong này à. Trời ơi, sao lại thế này! @172.39-185.43
+해설: 오. 어머니 방. | Cảnh 5. Phòng của mẹ. @185.43-186.91
+농부아내: 어머니! 글쎄, 저 사람이 지난번에 서울에 갔다가 젊은 여자를 데리고 왔어요. 그 여자가 바로 이 속에 숨어 있어요. 좀 보세요, 어머니. | Mẹ ơi! Mẹ xem, lần trước nhà con lên Seoul rồi dẫn một cô gái trẻ về. Cô ta đang trốn ngay trong này. Mẹ xem đi. @187.63-200.22
+어머니: 뭐라고? 젊은 여자라고? 어디 보자. | Cái gì? Cô gái trẻ á? Đâu, để mẹ xem. @200.82-205.00
+어머니: 아니, 넌 누구냐? 어서 나오지 못해? 아이고, 이걸 어떡해! 얘야, 이건 네 남편이 데리고 온 여자가 아니라 네 시아버지의 여자구나. | Ơ, mày là ai? Còn không mau ra đây? Trời ơi, làm sao bây giờ! Con ơi, đây không phải người chồng con dẫn về mà là người đàn bà của bố chồng con đấy. @206.14-219.86
+어머니: 여보, 당신 어떻게 된 거예요? 언제 이 늙은 여자를 집에 데려다 놓았어요? 누구예요? 빨리 말해요! | Ông ơi, chuyện này là thế nào? Ông đưa mụ già này về nhà từ bao giờ? Là ai? Nói mau! @220.19-229.61
+아버지: 뭐라고? 내가 늙은 여자를 데려왔다고? 어디 좀 봅시다. | Cái gì? Tôi dẫn bà già về á? Đâu, cho tôi xem. @230.37-235.53
+아버지: 아니, 이건 늙은 영감 아니오? 당신 언제부터 나 몰래 이 영감을 만났소? 어떤 놈이오? | Ơ, đây chẳng phải là lão già sao? Bà lén tôi gặp lão này từ bao giờ? Thằng nào thế? @236.68-244.32
+농부아내: 아니에요, 아버님! 그 속에는 젊은 여자가 있어요. | Không phải đâu, bố ơi! Trong đó có cô gái trẻ mà. @245.02-249.31
+어머니: 젊은 여자라니? 아니야, 늙은 여자가 나한테 소리를 질렀어. | Cô gái trẻ gì? Không phải, mụ già quát mẹ đấy. @250.07-256.15
+농부: 아휴, 이걸 어쩌나……. | Ôi, biết làm sao đây… @257.06-258.65
+농부: 이건 세상 모든 것을 그대로 보여 주는 거울이라는 거예요. 아버지가 보면 아버지 얼굴, 어머니가 보면 어머니 얼굴, 그리고 당신이 보면 당신 얼굴이 보이는 신기한 물건이란 말이에요. 이제 깨뜨리{고 말았으니|1-2} 아무것도 볼 수 없게 되었어요. | Cái này gọi là gương, nó cho thấy mọi thứ trên đời y như thật. Bố nhìn thì thấy mặt bố, mẹ nhìn thì thấy mặt mẹ, còn mình nhìn thì thấy mặt mình, là đồ vật thần kỳ như thế đấy. Giờ làm vỡ mất rồi nên chẳng nhìn thấy gì được nữa. @258.86-285.40
+모두들: 우리는 그런 것도 모르고……. | Chúng ta chẳng biết gì cả… @286.29-289.40

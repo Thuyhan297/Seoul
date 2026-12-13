@@ -1,0 +1,13 @@
+# Tên bài: 12과 말하기 1 · 운동을 했더니 몸이 좋아졌어요
+# Mô tả: 서울대 한국어 3B · 12과 · Track 26 · 아키라 & 샤오밍
+# Ngữ pháp: 3b-g24 | 3b-g25
+# Vị trí: 샤오밍 57 9 | 아키라 75 16
+
+아키라: 샤오밍 씨, 요즘 운동 열심히 해요? 아주 건강해 보여요. | Xiaoming, dạo này anh tập thể dục chăm à? Trông khỏe mạnh quá. @3.69-9.01
+샤오밍: 그래요? 근육 운동을 계속{했더니|1-1} 몸이 좋아졌어요. | Vậy à? Tôi tập cơ bắp đều đặn nên cơ thể khỏe hơn. @9.71-14.26
+아키라: 전 요즘 아침에 일어나면 몸이 무거워요. 가끔 허리도 아프고요. | Dạo này sáng dậy tôi thấy người nặng nề. Thỉnh thoảng còn đau lưng nữa. @14.91-20.90
+샤오밍: 허리가 아픈 건 자세가 나빠서 그럴 수도 있어요. 스트레칭을 해 보면 어때요? | Đau lưng có thể do tư thế không tốt. Anh thử tập giãn cơ xem sao? @21.53-27.69
+아키라: 스트레칭은 재미가 없어서 꾸준히 하기가 어려워요. | Giãn cơ chán quá nên khó tập đều. @28.31-32.53
+샤오밍: 그건 그래요. 걷기 운동은 어때요? 점심 먹고 잠깐 걷기만 해도 {얼마나|1-2} 몸이 가벼워지{는지 몰라요|1-2}. | Cũng đúng. Thế đi bộ thì sao? Ăn trưa xong chỉ cần đi bộ một lát thôi mà người nhẹ nhõm biết bao. @33.16-41.94
+아키라: 저도 항상 생각은 하는데 혼자 운동하기가 좀 힘드네요. | Tôi cũng luôn nghĩ vậy nhưng tập một mình hơi khó. @42.57-47.58
+샤오밍: 그럼 저랑 같이 스포츠 센터에 다닐래요? 거기 강사가 참 좋아요. | Vậy anh đi trung tâm thể thao cùng tôi nhé? Huấn luyện viên ở đó tốt lắm. @48.20-54.31

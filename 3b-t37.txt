@@ -1,0 +1,13 @@
+# Tên bài: 13과 말하기 1 · 지금 입고 있는 양복이 잘 어울려요
+# Mô tả: 서울대 한국어 3B · 13과 · Track 37 · 직장 동료 & 아키라
+# Ngữ pháp: 3b-g35 | 3b-g36
+# Vị trí: 아키라 58 8 | 직장동료 77 19
+
+직장동료: 아키라 씨, 민수 씨 결혼식에서 사회를 본다던데 준비는 잘돼 가요? | Anh Akira, nghe nói anh làm MC đám cưới anh Minsu, chuẩn bị ổn chứ? @3.69-9.72
+아키라: 민수 씨 부탁이니까 하겠다고는 했는데 실수{할까 봐|1-1} 걱정이에요. | Vì anh Minsu nhờ nên tôi nhận lời, nhưng sợ mắc lỗi nên lo lắm. @10.35-16.27
+직장동료: 지난번 회의 때 보니까 한국어를 아주 잘하던데요, 뭘. 근데 지금 입{고 있는|1-2} 양복은 처음 보네요. 새로 샀어요? | Lần họp trước tôi thấy anh nói tiếng Hàn giỏi lắm mà. Mà bộ vest anh đang mặc lần đầu tôi thấy đấy. Mới mua à? @16.91-27.22
+아키라: 네, 좀 차려입고 가야 할 것 같아서 한 벌 마련했어요. 괜찮아요? | Vâng, tôi nghĩ phải ăn mặc chỉn chu nên sắm một bộ. Được không? @27.93-34.58
+직장동료: 멋있어요. 그 양복에 하늘색 넥타이를 매면 아주 잘 어울리겠는데요. | Đẹp lắm. Bộ vest đó mà thắt cà vạt xanh da trời thì hợp lắm đấy. @35.25-41.70
+아키라: 그래요? 그럼 그날 하늘색 넥타이를 매고 가야겠네요. 또 신경 써야 할 게 있을까요? | Vậy à? Thế hôm đó tôi phải thắt cà vạt xanh da trời mới được. Còn gì cần để ý nữa không? @42.33-49.99
+직장동료: 양복 색깔에 맞춰서 갈색 구두를 신으면 어때요? | Đi giày nâu cho hợp màu vest thì sao? @50.64-54.45
+아키라: 그럴게요. 이제 옷차림에는 자신이 생겼어요. | Tôi sẽ làm vậy. Giờ thì tôi tự tin về trang phục rồi. @55.08-59.37

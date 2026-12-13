@@ -1,0 +1,14 @@
+# Tên bài: 12과 말하기 2 · 운동을 했더니 몸이 좋아졌어요
+# Mô tả: 서울대 한국어 3B · 12과 · Track 29 · 강사 & 아키라
+# Ngữ pháp: 3b-g27 | 3b-g28
+# Vị trí: 아키라 66 11 | 강사 76 16
+
+강사: 자세를 보니 이 운동을 처음 하시{는 모양이에요|2-1}. | Nhìn tư thế thì có vẻ anh mới tập bài này lần đầu. @3.71-7.71
+아키라: 네, 근육 운동은 처음 해 봐요. | Vâng, lần đầu tôi tập cơ bắp. @8.34-11.18
+강사: 그럼 저를 따라해 보세요. 먼저 양손에 덤벨을 들고 무릎을 조금 굽히세요. 그다음에 천천히 팔을 굽혔다가 펴세요. | Vậy anh làm theo tôi nhé. Trước tiên hai tay cầm tạ rồi hơi khuỵu gối. Sau đó từ từ co tay rồi duỗi ra. @11.84-23.64
+아키라: 이렇게 하면 되나요? | Làm thế này là được phải không? @24.26-26.27
+강사: 네, 잘하셨어요. 이때 등과 가슴을 쫙 {펴야|2-2} 운동 효과를 볼 수 있어요. | Vâng, anh làm tốt lắm. Lúc này phải ưỡn thẳng lưng và ngực thì mới có hiệu quả. @26.90-33.68
+아키라: 알겠습니다. 그런데 계속 몸을 움직였더니 힘드네요. | Tôi hiểu rồi. Nhưng cứ vận động liên tục nên mệt quá. @34.35-40.06
+강사: 며칠 동안은 근육이 뭉치고 아플 거예요. | Vài ngày đầu cơ sẽ bị co cứng và đau đấy. @40.78-44.05
+아키라: 그럼 내일은 운동을 하루 쉬는 게 좋겠지요? | Vậy mai tôi nên nghỉ tập một ngày nhỉ? @44.69-49.06
+강사: 꾸준히 운동하{셔야|2-2} 효과가 있어요. 내일도 꼭 나오세요. | Phải tập đều đặn mới có hiệu quả. Mai anh nhất định đến nhé. @49.69-54.30

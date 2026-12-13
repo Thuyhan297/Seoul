@@ -1,0 +1,14 @@
+# Tên bài: 17과 말하기 2 · 두 사람이 연인 사이라니요?
+# Mô tả: 서울대 한국어 3B · 17과 · Track 84 · 알리 & 정우
+# Ngữ pháp: 3b-g82 | 3b-g83
+# Vị trí: 알리 31 9 | 정우 69 4
+
+알리: 김치가 아주 맛있는데 왜 안 먹어요? | Kim chi ngon lắm mà sao anh không ăn? @3.71-6.80
+정우: 실은 제가 매운 걸 못 먹어서요. 김치는 안 매운 것만 먹어요. | Thật ra tôi không ăn được cay. Kim chi thì tôi chỉ ăn loại không cay. @7.45-13.15
+알리: 매운 걸 못 먹{다니요|2-1}? 한국 사람은 누구나 매운 음식을 좋아하지 않아요? | Không ăn được cay á? Chẳng phải người Hàn ai cũng thích đồ cay sao? @13.82-19.65
+정우: 한국 사람{이라고 다|2-2} 매운 음식을 좋아하{는 건 아니에요|2-2}. | Không phải cứ là người Hàn thì đều thích đồ cay đâu. @20.30-24.32
+알리: 그런데 김치는 다 맵지 않아요? 안 매운 것도 있어요? | Nhưng kim chi chẳng phải đều cay sao? Có loại không cay à? @25.02-29.51
+정우: 그럼요. 동치미나 백김치는 하나도 안 매워요. | Có chứ. Kim chi củ cải nước hay kim chi trắng chẳng cay chút nào. @30.16-34.42
+알리: 제가 먹어 본 김치가 다 매워서 매운 음식이라고만 생각했어요. | Kim chi tôi từng ăn đều cay nên tôi cứ nghĩ đó là món cay. @35.11-40.20
+정우: 외국 사람들은 대부분 그렇게 생각해요. 하지만 안 매운 김치도 많아요. 김치 종류가 200가지가 넘어요. | Người nước ngoài phần lớn đều nghĩ vậy. Nhưng kim chi không cay cũng nhiều lắm. Kim chi có hơn 200 loại. @40.93-49.80
+알리: 그렇군요. 한국 문화는 알면 알수록 흥미로워요. | Ra vậy. Văn hóa Hàn Quốc càng tìm hiểu càng thấy thú vị. @50.47-55.46

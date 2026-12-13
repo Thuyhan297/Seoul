@@ -1,0 +1,15 @@
+# Tên bài: 11과 말하기 2 · 언제든지 일할 수 있어요
+# Mô tả: 서울대 한국어 3B · 11과 · Track 18 · 마리코 & 아키라
+# Ngữ pháp: 3b-g16 | 3b-g17
+# Vị trí: 마리코 20 23 | 아키라 48 3
+
+마리코: 아키라 씨, 요즘 회사 생활 어때요? | Anh Akira, dạo này đi làm thế nào? @3.70-7.31
+아키라: 보고서 준비 때문에 바쁘지만 동료들이 도와줘서 괜찮아요. | Bận vì chuẩn bị báo cáo nhưng đồng nghiệp giúp đỡ nên cũng ổn. @7.95-12.91
+마리코: 그렇군요. 저도 한국에서 일해 보고 싶은데 일자리가 있을까요? | Ra vậy. Tôi cũng muốn thử làm việc ở Hàn Quốc, liệu có việc không nhỉ? @13.58-19.08
+아키라: 어떤 일을 하고 싶은데요? | Chị muốn làm việc gì? @19.76-21.85
+마리코: 만약 일하게 {된다면|2-1} 학교 다니면서 할 수 있는 아르바이트가 좋을 것 같아요. | Nếu được làm thì tôi nghĩ việc làm thêm vừa đi học vừa làm được là tốt nhất. @22.49-28.36
+아키라: 그럼 일본어 번역을 해 보는 건 어때요? 마침 우리 회사에서 서류 번역할 사람을 구하고 있어요. | Vậy thử dịch tiếng Nhật thì sao? Vừa hay công ty tôi đang tìm người dịch tài liệu. @28.98-37.60
+마리코: 정말요? 그런데 제가 잘할 수 있을까요? | Thật ạ? Nhưng tôi có làm tốt được không nhỉ? @38.27-42.18
+아키라: 그럼요. 마리코 씨는 {무슨|2-2} 일{이든지|2-2} 성실하게 하잖아요. | Tất nhiên rồi. Chị Mariko việc gì cũng làm chăm chỉ mà. @42.80-48.04
+마리코: 그런데 근무 시간이 어떻게 돼요? | Mà giờ làm việc thế nào? @48.78-51.86
+아키라: 출퇴근 시간이 자유로워요. 원하는 시간에 {언제든지|2-2} 일할 수 있어요. | Giờ đi làm, tan làm tự do. Chị có thể làm bất cứ lúc nào chị muốn. @52.50-58.41

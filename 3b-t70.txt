@@ -1,0 +1,14 @@
+# Tên bài: 16과 말하기 1 · 가야금이 사람 키만 해요
+# Mô tả: 서울대 한국어 3B · 16과 · Track 70 · 알리 & 줄리앙
+# Ngữ pháp: 3b-g68 | 3b-g69
+# Vị trí: 줄리앙 28 23 | 알리 50 2
+
+알리: 줄리앙 씨는 주말에 보통 뭐 해요? | Anh Julien cuối tuần thường làm gì? @3.71-6.58
+줄리앙: 요즘 가야금 배우러 다니는데 무척 재미있어요. | Dạo này tôi đi học đàn gayageum, vui lắm. @7.26-11.06
+알리: 가야금요? 그게 뭐예요? | Gayageum á? Đó là gì vậy? @11.71-14.44
+줄리앙: 한국 전통 악기예요. 긴 네모 모양 나무판 위에 줄이 12개 있어요. | Là nhạc cụ truyền thống Hàn Quốc. Trên tấm gỗ dài hình chữ nhật có 12 dây. @15.11-21.52
+알리: 아, 본 적이 있어요. 그거 크기가 꽤 큰 것 같던데……. | À, tôi từng thấy rồi. Hình như nó khá to… @22.20-27.37
+줄리앙: 네, 사람 키{만 해요|1-1}. | Vâng, to bằng người ấy. @28.05-30.36
+알리: 그런데 연주는 어떻게 해요? | Thế chơi thế nào? @31.06-33.44
+줄리앙: 손가락으로 줄을 누르거나 튕겨서 소리를 내요. 소리가 참 좋은데 알리 씨도 배워 볼래요? | Dùng ngón tay ấn hoặc gảy dây để tạo âm thanh. Âm thanh hay lắm, anh Ali có muốn học thử không? @34.09-41.39
+알리: 아유, 전 음치라서 악기는 배{울 생각도 못 해요|1-2}. | Ôi, tôi mù âm nhạc nên học nhạc cụ thì không dám nghĩ tới. @42.05-46.73
