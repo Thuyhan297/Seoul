@@ -1,0 +1,13 @@
+# Tên bài: 13과 말하기 1 · 주변이 조용해서 살기 좋아요
+# Mô tả: 서울대 한국어 2B · 13과 · Track 34 · 나나 & 줄리앙
+# Ngữ pháp: 2b-g32 | 2b-g33
+# Vị trí: 줄리앙 31 6 | 나나 69 18
+
+나나: 학교 근처로 이사하고 싶은데 괜찮은 집이 있{을지 모르겠어요|1-1}. | Tôi muốn chuyển đến gần trường nhưng không biết có nhà nào được không. @3.70-9.31
+줄리앙: 왜요? 지금 사는 집이 마음에 안 들어요? | Sao vậy? Chị không thích nhà đang ở à? @9.93-14.11
+나나: 지금 사는 집은 방이 넓어서 좋{기는 하지만|1-2} 학교에서 너무 멀어요. | Nhà đang ở phòng rộng nên thích thì thích thật, nhưng xa trường quá. @14.74-20.94
+줄리앙: 그래요? 그럼 학교 근처에 있는 부동산에 한번 가 보세요. | Vậy à? Thế chị thử đến văn phòng bất động sản gần trường xem. @21.56-27.97
+나나: 그렇지 않아도 수업 후에 가 보려고요. | Đúng lúc tôi cũng định tan học sẽ đến đó. @28.60-31.92
+줄리앙: 어떤 집을 구하는데요? | Chị tìm nhà như thế nào? @32.54-34.60
+나나: 시설이 잘되어 있는 원룸을 구했으면 좋겠어요. | Tôi mong tìm được phòng studio tiện nghi đầy đủ. @35.22-39.60
+줄리앙: 요즘 새로 지은 원룸이 많으니까 쉽게 구할 수 있을 거예요. | Dạo này có nhiều phòng mới xây nên chắc sẽ tìm được dễ thôi. @40.23-46.16

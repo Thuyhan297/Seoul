@@ -1,0 +1,15 @@
+# Tên bài: 13과 말하기 2 · 주변이 조용해서 살기 좋아요
+# Mô tả: 서울대 한국어 2B · 13과 · Track 37 · 중개인 & 아키라
+# Ngữ pháp: 2b-g35 | 2b-g36
+# Vị trí: 아키라 27 12 | 중개인 69 12
+
+중개인: 어서 오세요. | Xin mời vào. @3.70-5.07
+아키라: 원룸을 하나 찾고 있는데요. | Tôi đang tìm một phòng studio. @5.70-8.30
+중개인: 언제쯤 이사하실 계획인가요? | Anh định chuyển nhà khoảng khi nào ạ? @8.92-11.64
+아키라: 두 달 후에 집 계약이 끝나{기 때문에|2-1} 그 전에 이사했으면 좋겠어요. | Hai tháng nữa hợp đồng nhà hết hạn nên tôi muốn chuyển trước đó. @12.26-18.42
+중개인: 아, 그러세요? 마침 좋은 원룸이 하나 있는데 근처에 공원도 있고 주변이 조용해서 살{기 좋아요|2-2}. | À, vậy ạ? Vừa hay có một phòng đẹp, gần đó có công viên, xung quanh yên tĩnh nên sống rất thích. @19.04-29.61
+아키라: 집세는 어떻게 돼요? | Tiền nhà thế nào ạ? @30.24-32.33
+중개인: 전세는 7,000만 원이고 월세는 보증금 1,000만 원에 50만 원이에요. | Thuê trọn gói (jeonse) là 70 triệu won, còn thuê tháng thì đặt cọc 10 triệu won, mỗi tháng 500.000 won. @32.97-40.19
+아키라: 좀 비싸네요. | Hơi đắt nhỉ. @40.81-42.50
+중개인: 좀 비싸기는 하지만 깨끗하고 시설도 잘되어 있{기 때문에|2-1} 마음에 드실 거예요. 한번 구경해 보세요. | Đắt thì có hơi đắt, nhưng sạch sẽ và tiện nghi đầy đủ nên chắc anh sẽ ưng. Anh xem thử nhé. @43.13-52.77
+아키라: 네, 그럼 보고 결정할게요. | Vâng, vậy tôi xem rồi quyết định. @53.38-56.65

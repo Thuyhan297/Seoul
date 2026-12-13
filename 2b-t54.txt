@@ -1,0 +1,13 @@
+# Tên bài: 15과 말하기 1 · 한국 생활에 익숙해졌어요
+# Mô tả: 서울대 한국어 2B · 15과 · Track 54 · 지훈 & 아키라
+# Ngữ pháp: 2b-g52 | 2b-g53
+# Vị trí: 아키라 36 5 | 지훈 63 3
+
+지훈: 아키라 씨, 오래간만이에요. | Akira, lâu rồi không gặp. @3.70-6.87
+아키라: 네, 안녕하세요? 지훈 씨, 그동안 잘 지냈어요? | Vâng, chào anh. Anh Jihun, thời gian qua anh khỏe chứ? @7.55-12.20
+지훈: 네, 잘 지냈어요. 아키라 씨는 요즘 어떻게 지내세요? 이제 한국 생활에 익숙{해졌어요|1-1}? | Vâng, tôi khỏe. Dạo này anh Akira thế nào? Giờ đã quen với cuộc sống ở Hàn chưa? @12.83-22.49
+아키라: 네, 회사 일에도 익숙{해지고|1-1} 한국 음식도 잘 먹{게 됐어요|1-2}. 지훈 씨도 별일 없지요? | Vâng, tôi đã quen việc công ty và cũng ăn được đồ ăn Hàn rồi. Anh Jihun cũng bình thường chứ? @23.11-32.12
+지훈: 전 다음 달부터 중국에서 일하{게 됐어요|1-2}. | Từ tháng sau tôi sẽ sang Trung Quốc làm việc. @32.75-36.77
+아키라: 아, 그래요? 얼마나 있을 건데요? | À, vậy à? Anh sẽ ở đó bao lâu? @37.39-41.07
+지훈: 2년 동안 있을 거예요. 그런데 지금까지 한 번도 외국에서 지내 본 적이 없어서 좀 걱정이에요. | Tôi sẽ ở 2 năm. Nhưng từ trước đến giờ chưa từng sống ở nước ngoài lần nào nên hơi lo. @41.69-50.78
+아키라: 걱정하지 마세요. 처음에는 힘들겠지만 곧 익숙{해질|1-1} 거예요. | Đừng lo. Lúc đầu chắc sẽ vất vả nhưng anh sẽ sớm quen thôi. @51.41-57.45

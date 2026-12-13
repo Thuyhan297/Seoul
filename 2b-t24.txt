@@ -1,0 +1,14 @@
+# Tên bài: 12과 말하기 1 · 저는 좀 조용한 편이에요
+# Mô tả: 서울대 한국어 2B · 12과 · Track 24 · 마리코 & 나나
+# Ngữ pháp: 2b-g22 | 2b-g23
+# Vị trí: 마리코 31 7 | 나나 64 4
+
+마리코: 여기가 내 방이야. | Đây là phòng của chị. @3.70-5.57
+나나: 책이 많네요. 이건 친구들 사진이에요? | Nhiều sách quá. Đây là ảnh bạn bè chị ạ? @6.21-10.50
+마리코: 응, 작년 크리스마스 때 찍었어. | Ừ, chụp hồi Giáng sinh năm ngoái. @11.14-14.54
+나나: 참 즐거{워 보여요|1-1}. 언니 옆에 있는 사람은 누구예요? | Trông vui thật đấy. Người bên cạnh chị là ai vậy? @15.16-20.06
+마리코: 나하고 제일 친한 친구야. 어릴 때부터 자매{처럼|1-2} 지냈어. | Bạn thân nhất của chị. Từ nhỏ bọn chị đã thân như chị em. @20.68-26.01
+나나: 그래요? 언니하고 얼굴도 닮은 것 같아요. | Vậy ạ? Hình như mặt cũng giống chị nữa. @26.64-30.94
+마리코: 그런 말 많이 들어. 우리 둘 다 이마가 넓고 눈이 커서 그런 것 같아. | Chị hay nghe nói thế lắm. Chắc vì cả hai đều trán rộng, mắt to. @31.57-36.82
+나나: 성격도 비슷해요? | Tính cách cũng giống nhau ạ? @37.50-39.25
+마리코: 아니, 성격은 정말 달라. 나는 활발한 성격인데 내 친구는 내성적이야. | Không, tính cách khác hẳn. Chị thì hoạt bát, còn bạn chị thì hướng nội. @39.85-47.27

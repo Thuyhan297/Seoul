@@ -1,0 +1,13 @@
+# Tên bài: 12과 말하기 2 · 저는 좀 조용한 편이에요
+# Mô tả: 서울대 한국어 2B · 12과 · Track 27 · 스티븐 & 켈리
+# Ngữ pháp: 2b-g25 | 2b-g26
+# Vị trí: 스티븐 40 1 | 켈리 57 5
+
+스티븐: 켈리 씨의 이상형은 어떤 사람이에요? | Kelly, mẫu người lý tưởng của chị là người thế nào? @3.70-6.99
+켈리: 제가 좀 조용{한 편이라서|2-1} 활발한 사람이 좋아요. 말을 재미있{게|2-2} 하는 사람이면 더 좋고요. | Tôi thuộc kiểu khá trầm nên thích người hoạt bát. Nếu là người nói chuyện vui thì càng tốt. @7.64-15.96
+스티븐: 그래요? 제 친구 중에 괜찮은 친구가 있는데 한번 만나 볼래요? | Vậy à? Tôi có một người bạn khá được, chị gặp thử không? @16.58-23.39
+켈리: 어떤 사람인데요? | Người thế nào vậy? @24.03-25.62
+스티븐: 한국어 공부할 때 저를 많이 도와준 한국 친구인데 활발하고 재미있어요. 켈리 씨와 잘 어울릴 것 같아요. | Là bạn Hàn Quốc đã giúp tôi nhiều khi học tiếng Hàn, hoạt bát và vui tính. Chắc sẽ hợp với chị lắm. @26.26-37.14
+켈리: 그래요? 학생이에요? | Vậy à? Là sinh viên à? @37.77-40.22
+스티븐: 아니요, 회사원이에요. 편하{게|2-2} 한번 만나 보세요. | Không, là nhân viên công ty. Chị cứ gặp thử thoải mái nhé. @40.85-46.26
+켈리: 좋아요. 그럼 나중에 연락 주세요. | Được. Vậy sau này liên lạc cho tôi nhé. @46.93-50.30

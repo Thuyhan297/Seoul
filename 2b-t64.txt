@@ -1,0 +1,14 @@
+# Tên bài: 16과 말하기 1 · 설날에는 밥 대신 떡국을 먹어요
+# Mô tả: 서울대 한국어 2B · 16과 · Track 64 · 스티븐 & 지연
+# Ngữ pháp: 2b-g62 | 2b-g63
+
+스티븐: 지연 씨, 이번 연휴에 고향에 내려가요? | Jiyeon, kỳ nghỉ dài lần này chị có về quê không? @3.69-8.08
+지연: 네, 한 달 전에 미리 기차표를 예매{해 놓았어요|1-1}. | Có, tôi đã đặt vé tàu trước từ một tháng trước rồi. @8.73-13.92
+스티븐: 그렇게 빨리 예매를 해야 돼요? | Phải đặt vé sớm như vậy à? @14.55-17.38
+지연: 네, 명절에는 고향에 가는 사람들이 많아서 서두르지 않으면 표 사기가 힘들어요. | Vâng, dịp lễ tết nhiều người về quê nên không nhanh tay thì khó mua vé lắm. @18.00-26.19
+스티븐: 그런데 한국에서는 설날에 보통 뭘 해요? | Mà ở Hàn Quốc ngày Tết thường làm gì? @26.80-31.46
+지연: 아침에 음식을 차려 놓고 차례를 지내요. 그리고 어른들께 세배를 해요. | Buổi sáng bày cỗ cúng tổ tiên. Rồi lạy chúc Tết người lớn. @32.11-39.71
+스티븐: 설날에 먹는 특별한 음식이 있어요? | Ngày Tết có món ăn đặc biệt nào không? @40.34-43.68
+지연: 설날에는 밥 {대신|1-2} 떡국을 먹어요. | Ngày Tết người ta ăn canh bánh gạo thay cho cơm. @44.30-47.98
+스티븐: 지연 씨도 떡국 끓일 줄 알아요? | Chị Jiyeon cũng biết nấu canh bánh gạo à? @48.61-51.59
+지연: 그럼요. 나중에 우리 집에 오면 제가 해 줄게요. | Tất nhiên. Sau này anh đến nhà tôi, tôi sẽ nấu cho. @52.23-57.12
