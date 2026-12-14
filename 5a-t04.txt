@@ -1,0 +1,21 @@
+# Tên bài: I-1 듣고 말하기 · 갸름한 얼굴에 긴 생머리
+# Mô tả: 서울대 한국어 5A · I-1 · Track 04 · Nghe: kịch truyền thanh miêu tả ngoại hình
+
+남자: 여자는 출입문이 잘 보이는 자리에 앉았다. | Cô gái ngồi ở chỗ nhìn rõ cửa ra vào. @22.58-27.81
+남자: 마음에 들지 않는 남자가 나오면 슬쩍 일어서 나가기로 마음먹고 빨간 모자는 무릎 위에 두었다. | Cô quyết định nếu người đàn ông đến mà không vừa ý thì sẽ lặng lẽ đứng dậy bỏ đi, nên để chiếc mũ đỏ trên đầu gối. @27.81-39.22
+남자: 왠지 긴장이 됐다. 선배 언니의 말대로라면 정말 괜찮은 사람일 거라는 기대 때문일 것이다. | Không hiểu sao cô thấy hồi hộp. Có lẽ vì kỳ vọng rằng, theo lời chị khóa trên, đó hẳn là người rất được. @39.56-50.55
+남자: 문이 열렸다. 미리 약속한 대로 검정색 코트에 목도리를 한 남자가 들어왔다. | Cửa mở. Như đã hẹn trước, một người đàn ông mặc áo khoác đen, quàng khăn bước vào. @50.55-58.69
+남자: 남자의 인상은 다소 차가워 보였다. | Ấn tượng về anh ta có vẻ hơi lạnh lùng. @58.69-62.40
+남자: 약간 각이 진 턱, 뒤로 빗어 넘긴 머리, 방금 면도한 듯 깨끗한 얼굴이 차가운 인상을 주었다. | Cằm hơi vuông, tóc chải ngược ra sau, khuôn mặt sạch sẽ như vừa cạo râu tạo nên ấn tượng lạnh lùng. @62.45-68.72
+남자: 짙은 회색 바지에 잘 닦은 구두를 신은 이 남자가 바로 기다리던 사람이다 싶어 여자가 무릎 위의 빨간색 모자를 쓰는 순간, 남자가 활짝 웃으며 손을 들어 올렸다. | Nghĩ rằng người đàn ông mặc quần xám đậm, đi giày bóng loáng này chính là người mình đang đợi, cô vừa đội chiếc mũ đỏ trên đầu gối lên thì anh ta cười tươi và giơ tay lên. @69.26-84.09
+남자: 여자도 손을 들었는데 그녀의 이상형은 그녀 옆을 지나가 버렸다. | Cô cũng giơ tay, nhưng mẫu người lý tưởng của cô lại đi lướt qua bên cạnh cô. @84.09-90.15
+남자: 이때 문으로 또 다른 남자가 들어왔다. 그 남자도 검정색 코트에 목도리를 두르고 있었다. | Lúc đó một người đàn ông khác bước vào cửa. Anh ta cũng mặc áo khoác đen và quàng khăn. @90.15-98.99
+남자: 그러나 좀 전의 남자와 달라도 너무 달랐다. | Nhưng anh ta khác hẳn người đàn ông lúc nãy. @98.99-103.58
+남자: 멋을 내어 묶은 목도리 때문에 목은 더욱 짧아 보였고 유행을 따라 앞머리를 짧게 잘라서 그런지 둥근 얼굴은 더욱 더 동그랗게 보였다. | Vì chiếc khăn thắt cầu kỳ mà cổ trông càng ngắn, và có lẽ vì cắt tóc mái ngắn theo mốt nên khuôn mặt tròn trông càng tròn hơn. @103.58-115.81
+남자: 여자는 고개를 숙이며 서둘러 일어서려고 했다. | Cô cúi đầu, vội định đứng dậy. @115.81-120.41
+남자: 그때 여자의 눈 앞에 검정색 양말에 흰색 운동화를 신은 남자의 발이 멈추어 섰다. | Đúng lúc đó, đôi chân người đàn ông đi tất đen với giày thể thao trắng dừng lại trước mắt cô. @120.41-127.49
+남자: '이건 날 무시한 거야. 어떻게 이런 차림으로 나올 수가 있지?' | 'Thế này là coi thường mình rồi. Sao lại có thể ăn mặc thế này mà đến chứ?' @127.73-133.28
+남자: "김지수 씨 아닙니까?" | "Có phải cô Kim Jisu không ạ?" @133.28-135.22
+남자: 남자는 도수 높은 안경 너머 작은 눈을 빛내며 여자를 내려다보고 있었다. | Người đàn ông nhìn xuống cô, đôi mắt nhỏ sáng lên sau cặp kính dày độ. @135.22-141.56
+남자: "네, 네…, 저… (아니요. 전 김지수가 아니에요! 절대 아니에요. 아! 이런. 빨간 모자.)." | "Vâng, vâng…, tôi… (Không. Tôi không phải Kim Jisu! Tuyệt đối không phải. A! Chết thật. Cái mũ đỏ.)." @141.56-146.58
+남자: 여자는 머리 위에 불이 붙은 것만 같았다. | Cô gái cảm thấy như đầu mình đang bốc lửa. @146.58-149.05

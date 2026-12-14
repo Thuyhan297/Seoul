@@ -1,0 +1,14 @@
+# Tên bài: III-3 읽고 말하기 · 듣고 싶은 말
+# Mô tả: 서울대 한국어 5A · III-3 · Track 25 · Bài đọc: bài báo về khảo sát "vợ chồng"
+
+낭독: 결혼한 부부가 아내 또는 남편에게 가장 듣고 싶어 하는 말은 서로에 대한 믿음과 위로의 말인 것으로 나타났다. | Câu mà các cặp vợ chồng muốn nghe nhất từ vợ hoặc chồng mình là những lời tin tưởng và an ủi dành cho nhau. @0.82-9.79
+낭독: 여론조사 전문 기관인 여론연구소가 최근 '부부'라는 주제로 30~50세 기혼자 5,000명(남녀 각각 2,500명)을 대상으로 실시한 설문 조사에 따르면, 상대방에게 들었을 때 가장 힘이 되는 말을 묻는 질문에 남편은 '당신을 믿어요'(71%), 아내는 '많이 힘들지요?'(49.5%)라고 응답했다. | Theo khảo sát chủ đề "vợ chồng" mà Viện nghiên cứu dư luận - cơ quan chuyên thăm dò dư luận - thực hiện gần đây với 5.000 người đã kết hôn từ 30 đến 50 tuổi (mỗi giới 2.500 người), khi được hỏi câu nào nghe từ đối phương tiếp thêm sức mạnh nhất, người chồng trả lời "Anh tin em/Em tin anh" (71%), người vợ trả lời "Vất vả lắm phải không?" (49,5%). @10.22-31.89
+낭독: 배우자에게 해 주고 싶은 말로는 '영원히 당신만을 사랑해'가 응답자의 46.4%에 달해 1위를 차지했다. | Câu muốn nói với bạn đời đứng đầu là "Mãi mãi chỉ yêu mình em/anh" với 46,4% người trả lời. @32.53-41.57
+낭독: 또한 배우자에게 가장 화가 날 때는 '나를 무시하는 말을 할 때'(29%)라는 응답이 가장 많았다. | Ngoài ra, lúc giận bạn đời nhất được trả lời nhiều nhất là "khi nói lời coi thường mình" (29%). @42.12-48.84
+낭독: 남편이 바라는 최고의 아내상은 '친구 같은 아내'(43.5%)인 반면 아내가 바라는 남편상은 '가정적인 남편'(49.5%)이었다. | Hình mẫu người vợ lý tưởng mà chồng mong muốn là "người vợ như bạn bè" (43,5%), còn hình mẫu người chồng mà vợ mong muốn là "người chồng của gia đình" (49,5%). @49.51-57.95
+낭독: 다시 태어나도 현재의 배우자와 다시 결혼할 것인가를 묻는 질문에는 응답자의 과반수인 61.7%가 '현재의 배우자와 결혼하겠다'고 응답했다. | Với câu hỏi nếu được sinh ra lần nữa có kết hôn lại với người bạn đời hiện tại không, hơn một nửa - 61,7% - trả lời "sẽ kết hôn với người hiện tại". @58.34-70.26
+낭독: 그러나 남성 응답자의 71.5%, 여성 응답자의 54.4%가 '현재의 배우자와 결혼하겠다'고 응답해 성별로 서로 차이를 보였다. | Nhưng 71,5% nam và 54,4% nữ trả lời như vậy, cho thấy sự khác biệt theo giới tính. @70.53-82.92
+낭독: '자녀가 있어도 좋아하지 않으면 이혼할 수도 있다'는 응답은 49%로 나타났다. | Câu trả lời "dù có con, nếu không còn yêu thì có thể ly hôn" chiếm 49%. @83.48-89.74
+낭독: 응답자의 절반 가량이 자녀가 이혼의 걸림돌이 되지 않는다고 생각한다는 조사 결과였는데, 남성(44%)에 비해 여성(55%)이 이혼에 대한 생각이 더 적극적인 것으로 파악되었다. | Kết quả cho thấy khoảng một nửa số người cho rằng con cái không phải là trở ngại của ly hôn, và nữ (55%) có suy nghĩ chủ động về ly hôn hơn nam (44%). @90.43-102.65
+낭독: 또한 '맞벌이를 하더라도 집안일은 여자 책임'이라는 생각에 동의하는 응답자는 여성(27%)뿐 아니라 남성도 37%에 그쳐 가사 분담에 대한 사고방식이 종전과 많이 달라지고 있는 것으로 분석되었다. | Ngoài ra, số người đồng ý rằng "dù cả hai cùng đi làm, việc nhà vẫn là trách nhiệm của phụ nữ" không chỉ ở nữ (27%) mà ở nam cũng chỉ 37%, cho thấy cách nghĩ về chia sẻ việc nhà đã khác trước nhiều. @103.21-118.36
+낭독: 또한 남성도 상황에 따라 전업주부를 할 수 있다는 데는 남성(65.4%)과 여성(69.4%)이 성별에 관계없이 비슷한 경향을 보였다. | Ngoài ra, về việc nam giới cũng có thể làm nội trợ toàn thời gian tùy hoàn cảnh, nam (65,4%) và nữ (69,4%) cho thấy xu hướng tương tự bất kể giới tính. @118.96-127.79

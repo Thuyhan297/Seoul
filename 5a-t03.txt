@@ -1,0 +1,13 @@
+# Tên bài: I-1 읽고 말하기 · 갸름한 얼굴에 긴 생머리
+# Mô tả: 서울대 한국어 5A · I-1 · Track 03 · Bài đọc: miêu tả ngoại hình (가, 나, 다). Đoạn 다 trích "우리들의 일그러진 영웅" (이문열)
+
+낭독: 가. 철수는 둥근 얼굴에 코가 납작하고 이마가 넓은 편이었다. | A. Cheolsu có khuôn mặt tròn, mũi tẹt và trán khá rộng. @0.86-5.83
+낭독: 특별히 잘 생기지도 않았고 청바지에 소매 없는 티셔츠를 입은, 어디에서라도 흔히 볼 수 있는 평범한 아이였다. | Cậu chẳng đẹp trai gì đặc biệt, mặc quần jean với áo thun sát nách, là một đứa trẻ bình thường có thể bắt gặp ở bất cứ đâu. @6.57-14.75
+낭독: 나를 올려다보고 있는 유난히 까맣고 동그란 눈이 아니었다면 나는 그냥 지나가고 말았을 것이다. | Nếu không phải vì đôi mắt tròn đen láy khác thường đang ngước nhìn tôi thì có lẽ tôi đã cứ thế đi qua. @15.94-22.57
+낭독: 나. 어머니는 전형적인 동양 미인이셨다. | B. Mẹ tôi là một mỹ nhân phương Đông điển hình. @26.28-29.07
+낭독: 갸름한 얼굴, 높지도 낮지도 않은 코, 그려 놓은 듯한 눈썹, 그리고 맑은 눈은 옛 미인도를 떠올리게 했다. | Khuôn mặt thon, sống mũi không cao không thấp, đôi lông mày như vẽ và đôi mắt trong khiến người ta nhớ đến những bức tranh mỹ nhân xưa. @29.75-39.38
+낭독: 예순을 넘긴 연세에도 불구하고 여전히 고운 얼굴에는 잔잔한 미소가 떠나지 않으셨고 머리는 늘 단정하게 빗어 올리셨다. | Dù đã ngoài sáu mươi, trên khuôn mặt vẫn đẹp ấy nụ cười hiền chưa bao giờ tắt, tóc lúc nào cũng chải búi gọn gàng. @40.49-50.04
+낭독: 일찍 돌아가신 아버지 대신 다섯 자식을 키우시느라 지쳐 피곤한 날도 있었을 텐데 40년을 한결같이 그런 모습이셨다. | Thay người cha mất sớm nuôi năm người con, hẳn cũng có những ngày mệt mỏi rã rời, vậy mà suốt 40 năm mẹ vẫn trước sau như một. @50.77-60.69
+낭독: 다. 나를 데리고 교무실로 들어서는 어머니를 알아보고 다가오는 담임 선생님도 내 기대와는 너무도 멀었다. | C. Thầy chủ nhiệm nhận ra mẹ đang dẫn tôi vào phòng giáo vụ và tiến lại gần, nhưng thầy khác xa so với kỳ vọng của tôi. @64.44-71.63
+낭독: 아름답고 상냥한 여선생님까지는 못 돼도 부드럽고 자상한 멋쟁이 선생님쯤은 될 줄 알았는데, 막걸리 방울이 튀어 하얗게 말라붙은 양복 윗도리 소매부터가 아니었다. | Không được là cô giáo xinh đẹp dịu dàng thì ít ra tôi cũng tưởng sẽ là một thầy giáo bảnh bao hiền hậu, nhưng ngay từ tay áo vest dính giọt rượu makgeolli khô trắng đã không phải rồi. @72.76-85.38
+낭독: 머리 기름은커녕 빗질도 안 해 부스스한 머리에 그날 아침 세수를 했는지가 정말로 의심스런 얼굴로 어머님의 말씀을 듣는 둥 마는 둥 하고 있는 그가 담임 선생이 된다는 게 솔직히 그렇게 실망스러울 수가 없었다. | Đầu tóc chẳng những không vuốt sáp mà còn không chải, rối bù, khuôn mặt thật đáng ngờ không biết sáng đó có rửa mặt chưa, nghe mẹ nói mà như không nghe — người như thế lại làm thầy chủ nhiệm, thật lòng tôi không thể thất vọng hơn. @86.17-102.50

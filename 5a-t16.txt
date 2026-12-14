@@ -1,0 +1,22 @@
+# Tên bài: II-2 읽고 말하기 · 사랑이란
+# Mô tả: 서울대 한국어 5A · II-2 · Track 16 · Bài đọc: truyện cổ tích "Ngưu Lang Chức Nữ"
+
+낭독: 견우와 직녀. 옛날 하늘나라의 임금에게는 딸 하나가 있었는데, 베를 잘 짜서 이름을 직녀라고 했습니다. | Ngưu Lang và Chức Nữ. Ngày xưa, vua trên thiên đình có một cô con gái dệt vải rất giỏi nên được đặt tên là Chức Nữ. @1.25-9.73
+낭독: 마음씨도 곱고 영리해서 임금은 직녀를 무척 사랑했습니다. | Nàng vừa hiền hậu vừa thông minh nên nhà vua rất yêu thương nàng. @9.73-16.88
+낭독: 시집을 보낼 때가 되자, 임금은 견우라는 젊은이를 사위로 얻었습니다. 견우는 소를 돌보는 사람이었습니다. | Đến tuổi gả chồng, nhà vua chọn chàng trai tên Ngưu Lang làm con rể. Ngưu Lang là người chăn bò. @17.14-29.32
+낭독: 그런데 결혼한 견우와 직녀는 서로를 너무 사랑해서 잠깐이라도 안 보면 살 수 없을 지경이 되었습니다. | Nhưng sau khi cưới, Ngưu Lang và Chức Nữ yêu nhau đến mức không gặp nhau một lúc thôi cũng không sống nổi. @29.32-40.16
+낭독: 그러다 보니 각자 맡은 일에 신경을 쓰지 않고 같이 놀기만 해서 모든 일이 엉망이 되었습니다. | Thế rồi họ chẳng để tâm đến việc của mình, chỉ mải vui chơi bên nhau nên mọi việc rối tung. @40.16-50.06
+낭독: 임금은 이 모습을 보고 불같이 화가 났습니다. | Thấy vậy nhà vua nổi giận đùng đùng. @50.06-56.58
+낭독: 그래서 견우는 동쪽 하늘 끝으로, 직녀는 서쪽 하늘 끝으로 귀양을 보냈습니다. | Vì thế ngài đày Ngưu Lang ra tận cùng trời đông, Chức Nữ ra tận cùng trời tây. @56.58-66.80
+낭독: 귀양을 간 견우와 직녀는 일 년에 단 한 번, 음력 7월 7일 밤에만 은하수 강가에서 만날 수 있도록 허락을 받았으므로 그날이 오기만 손꼽아 기다렸습니다. | Bị đày đi, Ngưu Lang và Chức Nữ chỉ được phép gặp nhau bên bờ sông Ngân Hà mỗi năm một lần vào đêm mùng 7 tháng 7 âm lịch, nên họ đếm từng ngày chờ ngày ấy. @66.80-82.50
+낭독: 드디어 그날이 되어 두 사람은 은하수 강가로 갔지만 은하수는 너무나 넓은 강이었습니다. | Cuối cùng ngày ấy đến, hai người ra bờ sông Ngân Hà, nhưng sông Ngân Hà quá rộng. @82.50-91.92
+낭독: 다리는 물론 나룻배도 없어 만날 수 없었던 두 사람은 너무나 안타까워 눈물만 흘렸고 이 눈물은 비가 되어 땅 위에 떨어졌습니다. | Không có cầu, cũng chẳng có đò, không thể gặp nhau, hai người đau xót chỉ biết rơi lệ, và nước mắt ấy hóa thành mưa rơi xuống mặt đất. @91.92-105.26
+낭독: 그래서 해마다 칠월 칠석이 되면 이 세상에는 큰비가 오고 곳곳에 홍수가 나서 사람도 짐승도 큰 고통을 당하게 되었습니다. | Vì thế năm nào đến ngày thất tịch mùng 7 tháng 7, trần gian lại mưa lớn, khắp nơi lũ lụt, người và vật đều khổ sở. @105.26-118.04
+낭독: 생각다 못해 까치와 까마귀가 은하수에 올라가 다리를 놓아 두 사람이 만날 수 있게 해 주기로 했습니다. | Nghĩ mãi, chim khách và quạ quyết định bay lên sông Ngân Hà bắc cầu để hai người gặp nhau. @118.04-130.12
+낭독: 칠석날 이 세상의 까치란 까치, 까마귀란 까마귀는 모두 하늘나라로 날아가 자기들의 몸으로 다리를 만들어 견우와 직녀가 그 위를 밟고 건너게 해 주었습니다. | Vào ngày thất tịch, tất cả chim khách và quạ trên đời bay lên trời, lấy thân mình làm cầu để Ngưu Lang và Chức Nữ bước qua. @130.12-146.24
+낭독: 견우와 직녀는 까마귀와 까치가 만든 오작교 위에서 서로를 만날 수 있었습니다. | Ngưu Lang và Chức Nữ đã gặp được nhau trên cầu Ô Thước do quạ và chim khách bắc. @146.24-154.93
+낭독: 그 후로도 까마귀와 까치들은 해마다 칠석날이 되면 은하수로 가서 견우와 직녀를 위해 다리를 만들어 주었습니다. | Từ đó về sau, năm nào đến ngày thất tịch quạ và chim khách cũng bay đến sông Ngân Hà bắc cầu cho Ngưu Lang và Chức Nữ. @154.93-166.87
+낭독: 매년 칠석날이 지나면 까마귀와 까치의 머리가 벗어지는데 이것은 다리를 만들어 머리 위로 두 사람을 걸어 다니게 했기 때문이라고 합니다. | Người ta nói mỗi năm sau ngày thất tịch, đầu quạ và chim khách bị trụi lông là vì đã làm cầu cho hai người đi trên đầu. @166.87-182.08
+낭독: 그 후로 심한 비는 더 이상 오지 않게 되었습니다. | Từ đó không còn những trận mưa lớn nữa. @182.08-187.20
+낭독: 그래도 해마다 칠월 칠석날이면 비가 조금씩은 내립니다. | Dù vậy năm nào đến ngày thất tịch trời vẫn mưa lất phất. @187.20-193.02
+낭독: 이 비는 오랜만에 만나는 견우와 직녀가 반가워서 흘리는 눈물이라고 합니다. | Người ta nói cơn mưa ấy là nước mắt vui mừng của Ngưu Lang và Chức Nữ khi lâu ngày mới gặp nhau. @193.02-204.22

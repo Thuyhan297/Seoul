@@ -1,0 +1,22 @@
+# Tên bài: I-2 읽고 말하기 · A형 성격과 B형 성격
+# Mô tả: 서울대 한국어 5A · I-2 · Track 06 · Bài đọc: tính cách loại A và loại B
+
+낭독: 사람의 성격은 여러 가지 기준으로 나눌 수 있다. | Tính cách con người có thể phân chia theo nhiều tiêu chí. @0.88-4.57
+낭독: 그 가운데 스트레스에 관한 연구 결과를 활용하여 나눈 성격 유형으로 A형과 B형이 있다. | Trong đó có kiểu A và kiểu B, là các loại tính cách được phân chia dựa trên kết quả nghiên cứu về căng thẳng. @5.32-12.43
+낭독: A형과 B형 성격은 서로 뚜렷하게 구분되는 특징이 있다. | Tính cách A và B có những đặc điểm phân biệt rõ ràng. @13.15-17.82
+낭독: 사람들은 보통 두 가지 성격을 부분적으로 다 갖고 있는데, 어느 쪽 특징을 더 많이 갖고 있느냐에 따라 A형 성격에 속하기도 하고 B형 성격에 속하기도 한다. | Thông thường con người đều mang một phần cả hai tính cách, và tùy theo mang nhiều đặc điểm của bên nào hơn mà thuộc tính cách A hay tính cách B. @18.51-31.15
+낭독: A형 성격은 일을 중요하게 여기는 성취 지향형으로 사회적으로 성공할 가능성이 높다. | Tính cách A là kiểu hướng đến thành tựu, coi trọng công việc, nên khả năng thành công trong xã hội cao. @31.83-39.24
+낭독: 그러나 성격이 급하고 경쟁심이 강해서 화를 잘 내고 스트레스에 민감하다. | Nhưng họ nóng vội, tính cạnh tranh mạnh nên dễ nổi giận và nhạy cảm với căng thẳng. @39.92-46.54
+낭독: 따라서 스트레스 때문에 생기는 각종 질병에 걸리거나 일중독이 될 위험이 높은 성격이다. | Vì vậy đây là tính cách có nguy cơ cao mắc các bệnh do căng thẳng hoặc nghiện công việc. @47.23-54.01
+낭독: 이와는 달리 B형 성격은 느긋하고 여유가 있으며 주변 사람들과 조화를 이루는 것을 가장 중요하게 생각하는 인간관계 지향형이다. | Ngược lại, tính cách B thong thả, ung dung, là kiểu hướng đến quan hệ con người, coi trọng nhất việc hòa hợp với người xung quanh. @54.69-65.82
+낭독: 관대하고 참을성이 많아 쉽게 흥분하지 않는 편이다. | Họ rộng lượng, nhẫn nại nên ít khi dễ bị kích động. @66.49-70.37
+낭독: 그래서 스트레스를 덜 받고 건강을 해치지도 않는다. | Vì thế họ ít căng thẳng hơn và cũng không hại đến sức khỏe. @71.07-75.58
+낭독: 그러나 매사에 소극적이고 행동이 느리다는 소리를 주변에서 많이 듣는다. | Nhưng họ hay bị người xung quanh nói là việc gì cũng thụ động và hành động chậm chạp. @76.23-82.26
+낭독: A형과 B형 성격은 여러 면에서 차이가 난다. | Tính cách A và B khác nhau ở nhiều mặt. @82.90-86.86
+낭독: 예를 들어서 A형은 B형에 비해 스트레스를 일으키는 요인을 더 많이 갖고 있다. | Chẳng hạn, so với B thì A có nhiều yếu tố gây căng thẳng hơn. @87.62-94.06
+낭독: A형은 스스로 목표를 높이 정하고 실패를 참지 못하기 때문에 모든 것을 완벽하게 처리하고 마음에 들지 않는 것은 받아들이지 않는다. | Người kiểu A tự đặt mục tiêu cao và không chịu được thất bại nên xử lý mọi việc thật hoàn hảo, không chấp nhận điều gì không vừa ý. @94.74-105.55
+낭독: 그래서 때로는 까다롭다는 인상을 준다. | Vì vậy đôi khi họ tạo ấn tượng khó tính. @106.23-109.59
+낭독: 또한 밤을 새우는 한이 있어도 목표로 정한 것은 반드시 해내고 빈틈없이 많은 것을 하려고 한다. | Ngoài ra, dù có phải thức trắng đêm họ cũng nhất định hoàn thành mục tiêu đã định và muốn làm thật nhiều việc không sơ hở. @110.31-118.26
+낭독: 그 결과 A형 성격은 심장병, 위장병, 디스크 등의 병을 앓을 확률이 B형 성격에 비해 두 배 이상 높다. | Kết quả là tính cách A có xác suất mắc các bệnh như bệnh tim, bệnh dạ dày, thoát vị đĩa đệm cao gấp hơn hai lần so với tính cách B. @118.94-129.27
+낭독: 성격은 유전적 요인과 성장 환경 등에 의해 결정되고 쉽게 고칠 수 없는 것이지만 자신의 성격이 A형이라고 여기면 건강을 위해서 성격을 바꾸려는 노력이 필요하다. | Tính cách được quyết định bởi yếu tố di truyền và môi trường trưởng thành, không dễ sửa, nhưng nếu thấy mình thuộc kiểu A thì cần cố gắng thay đổi vì sức khỏe. @131.00-144.43
+낭독: 누구도 완벽할 수 없다는 사실을 받아들이고 계획을 무리하게 세우지 않는다면 매사에 좀 더 여유를 가질 수 있을 것이다. | Nếu chấp nhận sự thật rằng không ai có thể hoàn hảo và không lập kế hoạch quá sức thì sẽ có thể thong thả hơn trong mọi việc. @145.13-154.48
