@@ -1,0 +1,26 @@
+# Tên bài: V-3 듣고 말하기 · 공부 잘하는 비결
+# Mô tả: 서울대 한국어 5A · V-3 · Track 42 · Nghe: bài thuyết trình "Bí quyết giỏi tiếng Hàn"
+
+여자: 여러분, 안녕하세요. 오늘 제가 말씀드리려고 하는 것은 '한국어를 잘하는 비결'에 대한 것입니다. | Xin chào mọi người. Hôm nay tôi muốn nói về "bí quyết giỏi tiếng Hàn". @0.83-8.62
+여자: 여러분은 한국어를 배운 지 얼마나 되었나요? 저는 1년이 다 됐습니다. | Các bạn học tiếng Hàn được bao lâu rồi? Tôi được gần một năm. @9.21-15.57
+여자: 한국어 배우기가 어렵습니까? 저도 어렵습니다. | Học tiếng Hàn có khó không? Tôi cũng thấy khó. @16.16-20.83
+여자: 여러분은 지금 실력에 만족하십니까? 저는 아직 만족 못합니다. | Các bạn có hài lòng với trình độ hiện tại không? Tôi thì vẫn chưa hài lòng. @21.47-27.44
+여자: 그럼 어떻게 하면 한국어 실력을 기를 수 있을까요? 저는 다음과 같이 세 가지 방법을 제안하고자 합니다. | Vậy làm thế nào để nâng cao trình độ tiếng Hàn? Tôi xin đề xuất ba cách sau. @28.13-36.91
+여자: 첫째, 무조건 암기하고 반복하십시오. | Thứ nhất, hãy học thuộc và lặp lại vô điều kiện. @37.46-41.66
+여자: 다른 과목을 공부할 때는 암기식 공부가 바람직하지 않을 수도 있지만 저는 외국어 공부에서는 암기가 아주 중요하다고 생각합니다. | Học các môn khác thì học thuộc lòng có thể không tốt, nhưng tôi nghĩ học ngoại ngữ thì học thuộc rất quan trọng. @42.53-52.75
+여자: 수업 시간에 배운 단어와 문장을 무조건 암기하고 한국 사람에게 실제 사용해 보세요. | Hãy học thuộc từ và câu đã học trên lớp rồi dùng thử thật với người Hàn. @53.42-60.13
+여자: 이것이 어려우면 혼자 중얼거리면서 반복하셔도 됩니다. | Nếu khó thì lẩm bẩm một mình để lặp lại cũng được. @60.45-64.88
+여자: 둘째, 여러분 옆에 있는 한국어 선생님과 친구들을 적극 활용하십시오. | Thứ hai, hãy tận dụng tối đa giáo viên tiếng Hàn và bạn bè bên cạnh. @65.55-71.85
+여자: 말이 틀려도 하나도 창피한 게 아닙니다. | Nói sai cũng chẳng có gì xấu hổ. @72.34-75.64
+여자: 연습한 대로 친구들과 이야기를 나누고, 수업 시간에 더욱 적극적으로 이야기하세요. | Hãy nói chuyện với bạn bè như đã luyện và phát biểu tích cực hơn trong giờ học. @76.26-82.59
+여자: 실패한 횟수가 늘수록 여러분의 한국어 실력도 늘어날 겁니다. | Số lần thất bại càng nhiều thì trình độ tiếng Hàn của bạn càng tăng. @82.83-87.63
+여자: 셋째, 한국 사람들과 적극적으로 얘기를 나눠 보십시오. | Thứ ba, hãy chủ động trò chuyện với người Hàn. @88.39-93.56
+여자: 기회가 없다고요? 그것은 핑계에 불과합니다. | Bạn nói không có cơ hội ư? Đó chỉ là cái cớ. @94.05-98.35
+여자: 기회라는 것은 기다리는 것이 아니고 스스로 만드는 것입니다. | Cơ hội không phải để chờ mà là tự mình tạo ra. @98.79-103.46
+여자: 저는 기회만 있으면 한국 사람한테 말을 겁니다. 예를 들어 버스나 지하철에서도 옆자리에 앉은 사람한테 말을 겁니다. | Hễ có cơ hội là tôi bắt chuyện với người Hàn. Ví dụ trên xe buýt hay tàu điện ngầm tôi cũng bắt chuyện với người ngồi bên cạnh. @104.05-113.75
+여자: 한 가지 비결을 알려 드리면, 아줌마를 잡으세요. | Tôi mách một bí quyết: hãy bắt chuyện với các bà cô. @114.37-118.15
+여자: 대부분의 아줌마들은 시간적인 여유가 있어서 그런지 친절하고 아주 자세하게 말해 줍니다. | Hầu hết các bà cô có lẽ vì có thời gian rảnh nên rất thân thiện và nói rất chi tiết. @118.57-125.37
+여자: 물론 말이 좀 빨라서 잘 이해하지 못하는 부분도 있습니다만, 대부분의 경우 어머니 같은 심정으로 따뜻하게 받아 줍니다. | Tất nhiên họ nói hơi nhanh nên có chỗ không hiểu, nhưng phần lớn họ đón nhận ấm áp như tấm lòng người mẹ. @125.95-135.54
+여자: 한국말 배우기가 쉽지 않고 시간도 오래 걸리는 일이겠지만 저와 같이 열심히 재미있게 공부합시다. | Học tiếng Hàn không dễ và tốn nhiều thời gian, nhưng hãy cùng tôi học thật chăm và vui nhé. @136.10-144.38
+여자: '나는 이렇게 하니까 도움이 되더라' 하는 여러분만의 비결이 있으면 가르쳐 주십시오. | Nếu bạn có bí quyết riêng kiểu "mình làm thế này thấy có ích", hãy chỉ cho tôi với. @145.04-150.48
+여자: 제 발표를 끝까지 들어주셔서 감사합니다. | Cảm ơn các bạn đã nghe bài thuyết trình của tôi đến cuối. @151.12-154.47

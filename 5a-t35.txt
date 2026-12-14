@@ -1,0 +1,19 @@
+# Tên bài: V-1 듣고 말하기 · 학교 이야기
+# Mô tả: 서울대 한국어 5A · V-1 · Track 35 · Nghe: trò chuyện về kỳ thi đại học (수능)
+
+남자: 이제 수능 시험이 끝났네요. 해마다 이맘때면 수능 시험의 문제점에 대한 얘기들이 많이 나오는 것 같아요. | Kỳ thi đại học đã kết thúc rồi. Năm nào cứ đến thời điểm này lại có nhiều ý kiến về những bất cập của kỳ thi. @0.80-7.91
+여자: 그래요. 3년 동안 교육받은 결과를 한 번의 시험으로 평가한다는 게 문제지요. | Đúng vậy. Vấn đề là đánh giá kết quả ba năm học chỉ bằng một lần thi. @8.47-14.79
+여자: 수능 시험을 1년에 여러 차례 실시하고, 학생들이 그중 가장 좋은 성적을 선택할 수 있도록 개선하자는 의견들이 많아요. | Nhiều người đề xuất cải tiến để tổ chức thi nhiều lần trong năm và học sinh được chọn kết quả tốt nhất. @14.90-23.70
+남자: 시험 문제 유형은 더 문제가 많은 것 같아요. | Dạng đề thi có vẻ còn nhiều vấn đề hơn. @24.25-27.40
+남자: 수능 시험은 모두 객관식이고 학교 교육에서 보는 시험도 사지선다형의 비중이 높잖아요. | Kỳ thi đại học toàn là trắc nghiệm, mà các bài thi ở trường cũng chủ yếu là trắc nghiệm bốn lựa chọn. @27.62-34.07
+남자: 어느 대학 교수가 계산을 해 보니까 우리나라 학생들은 초등학교에 입학해서 수능 시험을 볼 때까지 한 학생당 사지선다형 문제를 약 백만 개쯤 풀게 된대요. | Một giáo sư đại học tính ra rằng học sinh nước ta từ khi vào tiểu học đến lúc thi đại học, mỗi em giải khoảng một triệu câu trắc nghiệm bốn lựa chọn. @34.56-45.88
+여자: 와, 그렇게 많대요? | Ôi, nhiều đến thế cơ à? @46.42-48.55
+남자: 네. 그러다 보니 실력보다는 요령으로 시험을 보게 되고, 공부도 그런 요령을 익히는 게 중요하게 되는 거지요. | Vâng. Thế nên người ta thi bằng mẹo hơn là thực lực, và học hành cũng thành ra quan trọng nhất là luyện mẹo. @49.10-58.37
+남자: 그래서 우스갯소리지만, 선 볼 때도 한 사람씩 보면 결정할 수가 없으니 네 명의 후보자를 동시에 만나야 잘 찍을 수 있겠다는 얘기도 있어요. | Vì thế có câu đùa rằng đi xem mắt mà gặp từng người một thì không quyết được, phải gặp bốn ứng viên cùng lúc mới "khoanh" đúng được. @58.69-69.66
+남자: 사지선다형에 길들여져서 그렇다는 거지요. | Ý là vì đã quen với trắc nghiệm bốn lựa chọn. @70.06-73.08
+여자: 하긴 제가 학생 때는 시험에 붙으라고 보통 엿이나 찹쌀떡을 줬었는데, 요새는 잘 찍으라고 포크도 주잖아요. | Đúng là hồi tôi đi học người ta thường tặng kẹo mạch nha hay bánh nếp để thi "dính" đỗ, còn giờ thì tặng cả cái nĩa để "chọc" trúng đáp án. @73.61-82.73
+여자: 그런데 요즘은 학교 중간고사나 기말고사에서 서술형 같은 주관식 문제도 낸대요. | Nhưng nghe nói giờ thi giữa kỳ, cuối kỳ ở trường cũng ra câu tự luận rồi. @83.06-89.90
+여자: 물론 모의고사나 학력 평가는 수능 시험처럼 여전히 객관식이지만 말이에요. | Tất nhiên thi thử và đánh giá học lực thì vẫn trắc nghiệm như thi đại học. @90.35-99.40
+남자: 주관식은 객관식에서는 평가하기 어려운 창의적 사고 능력이나 지식을 평가할 수 있는 좋은 유형이라고 생각해요. | Tôi nghĩ tự luận là dạng tốt để đánh giá khả năng tư duy sáng tạo và kiến thức mà trắc nghiệm khó đánh giá. @99.40-104.24
+여자: 그런데 만약 수능 시험에 서술형이 포함되면 아마 난리가 날 거예요. | Nhưng nếu kỳ thi đại học có câu tự luận thì chắc sẽ loạn lắm. @104.79-111.25
+여자: 객관식은 정답이 정해져 있어서 누구든지 공정하게 채점할 수 있는데, 주관식은 아무리 노력해도 채점이 100% 공정하기가 어렵잖아요. | Trắc nghiệm có đáp án sẵn nên ai chấm cũng công bằng, còn tự luận thì dù cố mấy cũng khó chấm công bằng 100%. @111.37-122.49

@@ -1,0 +1,19 @@
+# Tên bài: VI-2 듣고 말하기 2 · 한국의 멋
+# Mô tả: 서울대 한국어 5A · VI-2 · Track 49 · Nghe 2: bài giảng so sánh vườn Hàn Quốc và vườn Nhật Bản
+
+남자: 오늘은 '한국의 미' 두 번째 시간으로 한국식 정원의 특징에 대하여 설명하겠습니다. | Hôm nay, buổi thứ hai về "vẻ đẹp Hàn Quốc", tôi sẽ giải thích đặc trưng của vườn kiểu Hàn Quốc. @0.81-6.86
+남자: 자, 이 사진을 봐 주십시오. 이 정원은 자연스러움을 살리는 한국식 정원의 특징을 잘 보여 줍니다. | Nào, mời các bạn xem bức ảnh này. Khu vườn này thể hiện rõ đặc trưng của vườn Hàn Quốc là giữ được sự tự nhiên. @7.03-15.33
+남자: 한국적인 아름다움이란 자연스러움을 최대한 살리는 것이라고 말씀드렸는데, 이 정원 역시 자연의 모양을 바꾸지 않고 그대로 두고 만든 점이 특징적입니다. | Tôi đã nói vẻ đẹp kiểu Hàn là phát huy tối đa sự tự nhiên; khu vườn này cũng đặc trưng ở chỗ được làm ra mà không thay đổi hình dáng tự nhiên. @15.94-28.15
+남자: 언덕이 있으면 그 언덕을 깎아내지 않고, 그 상태에서 나무를 심고 집을 지었지요. | Có ngọn đồi thì không san đồi đi mà trồng cây, dựng nhà ngay trên đó. @28.74-34.71
+남자: 다시 사진을 봐 주세요. 어떠세요? 한국적인 특징이 느껴집니까? | Mời xem lại bức ảnh. Thế nào? Các bạn có cảm nhận được nét đặc trưng Hàn Quốc không? @35.23-41.56
+여학생: 네, 그렇네요. 언덕이 있는데, 그 언덕을 깎아내지 않고 그대로 두고 거기에 작은 집을 지었네요. | Vâng, đúng vậy. Có ngọn đồi mà không san đi, cứ để nguyên rồi dựng một ngôi nhà nhỏ ở đó. @41.59-51.02
+여학생: 작은 집이 그곳 자연의 일부분인 것처럼 보이네요. | Ngôi nhà nhỏ trông như một phần của thiên nhiên nơi đó. @51.37-55.95
+남자: 그래요. 잘 지적했어요. 자연을 인간에 맞게 바꾸지 않는 것, 자연스러움이 한국적인 아름다움의 특징이지요. | Đúng vậy. Em nhận xét rất đúng. Không thay đổi thiên nhiên cho hợp với con người, sự tự nhiên chính là đặc trưng của vẻ đẹp Hàn Quốc. @56.15-62.17
+여학생: 그런데, 말씀 도중에 죄송한데요. 교수님, 다른 나라의 정원은 어떤가요? 다른가요? | Nhưng xin lỗi đã ngắt lời. Thưa giáo sư, vườn ở các nước khác thì sao ạ? Có khác không? @62.27-73.52
+남자: 예, 좀 다릅니다. 예를 들어 일본식 정원은 인공미를 추구한다고 합니다. | Vâng, hơi khác. Ví dụ, người ta nói vườn kiểu Nhật theo đuổi vẻ đẹp nhân tạo. @73.64-80.26
+남자: 다시 말해 사람이 손을 대어 자연을 닮은 정원을 만드는 것입니다. | Nói cách khác, con người tác động để tạo ra khu vườn giống với thiên nhiên. @80.62-85.64
+남자: 그러니까 정원에는 기본적으로 자연적인 요소들이 필요합니다. 산을 대표하는 언덕, 강을 대표하는 물, 그리고 나무와 꽃이지요. | Vì vậy khu vườn về cơ bản cần các yếu tố tự nhiên: ngọn đồi tượng trưng cho núi, nước tượng trưng cho sông, cùng cây và hoa. @86.17-96.89
+남자: 일본식 정원의 기본적인 형태는 흙을 쌓아 산 모양으로 언덕을 만들고 주변에 물길을 내는 것이지요. | Hình thức cơ bản của vườn Nhật là đắp đất thành đồi hình núi và tạo dòng nước xung quanh. @97.73-105.21
+남자: 그리고 일본은 대체로 마당이 넓지 않기 때문에 작은 공간에 자연물들을 최대한 축소하여 놓습니다. | Và vì ở Nhật sân thường không rộng nên họ thu nhỏ tối đa các vật tự nhiên đặt vào không gian nhỏ. @105.63-113.35
+남자: 위에서 말한 산도 사람 키 정도로 작게 하여 꾸미고요. 거기에 들어가는 자연물도 작게 하여 둡니다. | Ngọn núi nói trên cũng được làm nhỏ chỉ cao bằng người. Các vật tự nhiên đặt vào cũng được làm nhỏ. @113.96-121.62
+남자: 예를 들어 나무도 일부러 화분에 작게 기른 분재를 놓습니다. | Ví dụ, cây cũng là cây cảnh bonsai cố ý trồng nhỏ trong chậu. @122.15-126.77

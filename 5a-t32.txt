@@ -1,0 +1,19 @@
+# Tên bài: IV-2 듣고 말하기 · 취업 준비
+# Mô tả: 서울대 한국어 5A · IV-2 · Track 32 · Nghe: phỏng vấn xin việc
+
+남자: 먼저 자기소개 좀 해 주시겠습니까? | Trước hết, chị có thể giới thiệu bản thân không? @0.81-3.52
+여자: 저는 항상 해결 방법은 있다는 긍정적인 생각으로 살려고 노력하는 사람입니다. | Tôi là người luôn cố gắng sống với suy nghĩ tích cực rằng việc gì cũng có cách giải quyết. @4.08-10.37
+여자: 그래서 무슨 일이든 적극적인 자세로 남들보다 두 배 더 열심히 하려고 노력하고 있습니다. | Vì vậy việc gì tôi cũng cố gắng làm với thái độ chủ động và chăm chỉ gấp đôi người khác. @10.52-18.19
+여자: 학교 다닐 때는 통역이나 관광 안내 아르바이트를 하면서 사람들을 보살피고 사람들의 의견을 듣고 조정하는 경험을 많이 했습니다. | Khi còn đi học, tôi làm thêm phiên dịch và hướng dẫn du lịch nên có nhiều kinh nghiệm chăm sóc mọi người, lắng nghe và điều hòa ý kiến. @18.54-28.28
+여자: 또 한국에서 오랫동안 공부하고 생활하면서 한국에 대해 많은 것을 알게 되고 많은 것을 이해하게 되었습니다. | Ngoài ra, học tập và sống ở Hàn Quốc lâu năm nên tôi biết và hiểu nhiều điều về Hàn Quốc. @28.54-37.16
+여자: 저의 이런 장점을 살려 일한다면 회사에 꼭 필요한 사람이 될 수 있다고 생각합니다. 감사합니다. | Tôi nghĩ nếu phát huy những điểm mạnh này, tôi có thể trở thành người không thể thiếu của công ty. Xin cảm ơn. @37.46-44.13
+남자: 한국어 실력은 어느 정도입니까? | Trình độ tiếng Hàn của chị đến đâu? @44.66-47.22
+여자: 지난달에 한국어능력시험 6급에 합격했습니다. | Tháng trước tôi đã đỗ cấp 6 kỳ thi năng lực tiếng Hàn. @47.79-52.05
+여자: 일상생활의 말하기는 전혀 불편함이 없고 소설책도 거의 이해할 수 있고 드라마나 뉴스도 잘 이해합니다. 발표와 토론 연습도 많이 했습니다. | Giao tiếp hằng ngày hoàn toàn không gặp khó khăn, tôi hiểu được gần hết tiểu thuyết và hiểu rõ phim truyền hình, tin tức. Tôi cũng luyện thuyết trình và thảo luận nhiều. @52.28-63.80
+여자: 또 저는 우리 나라에 있을 때부터 한국에서 출장 온 직원들을 안내하는 일도 하고 간단한 통역도 했습니다. | Ngoài ra, từ khi còn ở nước tôi, tôi đã hướng dẫn nhân viên từ Hàn Quốc sang công tác và phiên dịch đơn giản. @63.89-71.90
+여자: 한국에 와서는 아르바이트로 주로 영화, 드라마, 웹 페이지 등의 번역 일을 했습니다. | Sang Hàn Quốc, tôi làm thêm chủ yếu là dịch phim, phim truyền hình, trang web. @72.17-78.86
+여자: 앞으로도 제 한국어 능력을 더욱 향상시키기 위해 계속 노력하겠습니다. | Sau này tôi sẽ tiếp tục cố gắng nâng cao năng lực tiếng Hàn của mình hơn nữa. @79.08-84.33
+남자: 만약 입사하게 된다면 어떤 마음으로 일하겠습니까? | Nếu được vào công ty, chị sẽ làm việc với tâm thế thế nào? @84.90-88.56
+여자: 회사에 꼭 필요한 사람이 되고 싶습니다. 또 한국과 우리 나라를 잇는 인재가 되고 싶습니다. | Tôi muốn trở thành người không thể thiếu của công ty. Tôi cũng muốn trở thành nhân tài kết nối Hàn Quốc với nước tôi. @88.56-95.23
+여자: 이 꿈을 위해 어떤 환경에서도 밝은 미소와 친절함으로 일하겠습니다. | Vì ước mơ đó, trong bất cứ hoàn cảnh nào tôi cũng sẽ làm việc với nụ cười tươi và sự thân thiện. @95.53-101.06
+여자: 아직 많이 부족하다는 것을 알고 있습니다. 항상 배우는 자세로 끊임없이 성실하게 노력하겠습니다. | Tôi biết mình còn nhiều thiếu sót. Tôi sẽ luôn giữ tinh thần học hỏi và không ngừng nỗ lực chăm chỉ. @101.35-108.81

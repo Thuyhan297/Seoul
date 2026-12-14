@@ -1,0 +1,24 @@
+# Tên bài: VI-2 읽고 말하기 · 한국의 멋
+# Mô tả: 서울대 한국어 5A · VI-2 · Track 47 · Bài đọc: đặc trưng của vẻ đẹp "멋" Hàn Quốc
+
+낭독: 한국인들은 어떤 것을 아름답다고 느낄까? 한국적인 아름다움의 판단 기준은 흔히 '멋'으로 파악된다. | Người Hàn cảm thấy điều gì là đẹp? Tiêu chuẩn đánh giá vẻ đẹp kiểu Hàn thường được hiểu là "meot". @0.82-10.24
+낭독: 전문가들은 한국적인 멋의 대표적인 특징으로 두 가지를 들고 있다. 그 하나는 소박함이고, 다른 하나는 자연스러움이다. | Các chuyên gia nêu hai đặc trưng tiêu biểu của "meot" kiểu Hàn: một là sự mộc mạc, hai là sự tự nhiên. @10.99-21.41
+낭독: 한국적인 멋에는 꾸미지 않은 소박한 맛이 있다. | "Meot" kiểu Hàn có nét mộc mạc không tô vẽ. @22.40-26.26
+낭독: 이런 특징을 보이는 유물로 백자 달 항아리가 있다. | Di vật thể hiện đặc trưng này là chiếc hũ trăng bằng sứ trắng. @27.03-31.18
+낭독: 백자 달 항아리는 정교한 장식도 없고 고운 색깔도 쓰지 않고 오로지 흰색으로만 구워 낸 도자기이다. | Hũ trăng sứ trắng là đồ gốm không có trang trí tinh xảo, không dùng màu sắc đẹp mà chỉ nung toàn màu trắng. @32.08-40.55
+낭독: 그 모양은 아주 일그러진 것도 아니고 완벽한 둥근 원도 아니어서 자연스러우면서도 은은한 아름다움을 지닌다. | Hình dáng của nó không méo mó cũng không tròn hoàn hảo, nên mang vẻ đẹp tự nhiên mà kín đáo. @41.39-50.79
+낭독: 이렇듯 넉넉함과 깨끗함으로 높은 평가를 받아 온 백자 달 항아리야말로 한국의 소박한 아름다움을 나타내는 대표적인 유물임에 틀림없다. | Chiếc hũ trăng sứ trắng được đánh giá cao nhờ sự đầy đặn và trong sạch như vậy chắc chắn là di vật tiêu biểu thể hiện vẻ đẹp mộc mạc của Hàn Quốc. @51.67-63.09
+낭독: 한국적인 멋의 또 다른 특징을 한마디로 말하자면 자연스러움이라고 할 수 있다. | Nói ngắn gọn, đặc trưng khác của "meot" kiểu Hàn là sự tự nhiên. @64.25-70.16
+낭독: 자연스러운 한국의 멋을 보여 주는 대표적인 유물로는 조선 시대의 목공예품이 있다. | Di vật tiêu biểu thể hiện "meot" tự nhiên của Hàn Quốc là đồ mộc mỹ nghệ thời Joseon. @71.11-77.48
+낭독: 조선 시대의 목공예품은 인공적인 장식성을 최소한으로 줄이고 간결한 선과 면, 그리고 목재 자체가 갖고 있는 나뭇결의 미를 살리면서, 하나의 멋진 제품을 만들어 낸 점이 특징적이다. | Đồ mộc mỹ nghệ thời Joseon đặc trưng ở chỗ giảm tối đa tính trang trí nhân tạo, phát huy những đường nét, mặt phẳng giản dị và vẻ đẹp vân gỗ vốn có để tạo nên một sản phẩm tuyệt đẹp. @78.45-93.35
+낭독: 이외에도 한국적인 멋을 특징짓는 요소들이 있다. | Ngoài ra còn có những yếu tố khác đặc trưng cho "meot" kiểu Hàn. @94.46-98.19
+낭독: 이를테면 어떤 학자는 한국적인 멋의 특징으로 파격미를 꼽기도 한다. | Chẳng hạn, có học giả chọn vẻ đẹp phá cách là đặc trưng của "meot" kiểu Hàn. @98.65-104.76
+낭독: '파격'이라는 것은 정해진 모양에서 벗어나는 것을 말하는데, 파격성은 한국적인 자유로움을 나타낸다. | "Phá cách" là thoát khỏi khuôn mẫu định sẵn, và tính phá cách thể hiện sự tự do kiểu Hàn. @105.52-114.29
+낭독: 파격미를 잘 보여 주는 유물로 한 수필가가 소개한 연꽃 모양 청자 연적을 들 수 있다. | Di vật thể hiện rõ vẻ đẹp phá cách là chiếc bình đựng nước mài mực bằng sứ men ngọc hình hoa sen mà một nhà văn tùy bút đã giới thiệu. @115.12-121.85
+낭독: 이 연적에서 연꽃들은 모두 가지런히 달려 있는데 유독 꽃잎 하나만이 약간 옆으로 꼬부라져 있다. | Trên bình này, các cánh sen đều xếp ngay ngắn, chỉ riêng một cánh hơi cong sang bên. @122.68-131.79
+낭독: 이렇듯 균형 속에서 눈에 거슬리지 않는 불균형이 파격미이다. | Sự mất cân đối không gây chướng mắt giữa sự cân bằng như vậy chính là vẻ đẹp phá cách. @132.15-137.47
+낭독: 또한 여백의 미를 한국적인 멋으로 꼽는 경우도 있다. | Ngoài ra cũng có người coi vẻ đẹp của khoảng trống là "meot" kiểu Hàn. @138.06-142.45
+낭독: 예를 들어 전통적인 한국화를 보면 서양화와는 달리 비어 있는 공간들이 있는데, 이렇게 여백으로 남겨진 공간을 통하여 멋스러움이 나타난다고 할 수 있다. | Ví dụ, tranh Hàn Quốc truyền thống khác tranh phương Tây ở chỗ có những khoảng trống, và vẻ đẹp được thể hiện qua những không gian để trống ấy. @143.23-156.04
+낭독: 시대에 따라 모든 것이 변하듯이 '아름다움'의 판단 기준도 시대에 따라 바뀔 수 있다. | Như mọi thứ đều thay đổi theo thời đại, tiêu chuẩn đánh giá "cái đẹp" cũng có thể thay đổi theo thời đại. @156.59-163.55
+낭독: 오늘날의 한국인들 역시 세련되거나 화려한 모습에서 아름다움을 느끼기도 한다. | Người Hàn ngày nay cũng cảm nhận cái đẹp ở những gì tinh tế hay lộng lẫy. @164.46-170.68
+낭독: 그렇지만 여전히 많은 한국 사람들은 자연스럽고 소박한 모습에서 한국적인 아름다움을 발견하고 있으며 그런 멋을 살려 주변을 독특하게 꾸미고자 노력하고 있다. | Nhưng nhiều người Hàn vẫn tìm thấy vẻ đẹp kiểu Hàn ở sự tự nhiên, mộc mạc và đang cố gắng phát huy nét "meot" ấy để trang trí không gian xung quanh một cách độc đáo. @171.31-185.16

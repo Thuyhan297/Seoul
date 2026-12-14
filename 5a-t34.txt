@@ -1,0 +1,19 @@
+# Tên bài: V-1 읽고 말하기 · 학교 이야기
+# Mô tả: 서울대 한국어 5A · V-1 · Track 34 · Bài đọc: hệ thống giáo dục Hàn Quốc
+
+낭독: 한국은 국토가 좁고 자연 자원도 풍부하지 않은 나라여서 현재와 같은 경제 성장을 이루기까지 교육받은 인적 자원이 중요한 역할을 해 왔다. | Hàn Quốc là nước lãnh thổ hẹp, tài nguyên thiên nhiên không dồi dào, nên nguồn nhân lực được giáo dục đã đóng vai trò quan trọng để đạt được sự tăng trưởng kinh tế như hiện nay. @0.80-12.40
+낭독: 그러므로 한국 사회에서 교육이 차지하는 비중은 상당히 높은 편이다. | Vì vậy, vị trí của giáo dục trong xã hội Hàn Quốc khá cao. @12.97-18.28
+낭독: 한국 정부는 독립한 이후인 1949년에 교육법을 제정하고 미국의 6-3-3-4 학제를 도입하였는데 이것이 한국 교육 제도의 근간이 되었다. | Năm 1949 sau khi độc lập, chính phủ Hàn Quốc ban hành luật giáo dục và áp dụng hệ thống học chế 6-3-3-4 của Mỹ, đây trở thành nền tảng của chế độ giáo dục Hàn Quốc. @18.86-31.55
+낭독: 한국의 학제는 초등학교 6년, 중학교 3년, 고등학교 3년, 대학교 4년 교육을 중심으로 하며 여기에 유치원 교육 2년과 2~3년의 전문대 교육이 제공된다. | Học chế Hàn Quốc lấy trọng tâm là tiểu học 6 năm, trung học cơ sở 3 năm, trung học phổ thông 3 năm, đại học 4 năm, ngoài ra còn có 2 năm mẫu giáo và 2-3 năm cao đẳng. @32.11-46.18
+낭독: 학교는 운영 주체에 따라 국립, 공립, 사립의 세 종류로 나뉜다. | Trường học được chia thành ba loại quốc lập, công lập và tư thục theo chủ thể quản lý. @46.73-52.54
+낭독: 또한 중학교까지의 교육 과정을 전 국민의 의무 교육으로 정하고 있다. | Ngoài ra, chương trình giáo dục đến hết trung học cơ sở được quy định là giáo dục bắt buộc cho toàn dân. @53.09-58.35
+낭독: 한 학년은 2학기제로 3월과 9월에 학기를 시작한다. | Một năm học có hai học kỳ, bắt đầu vào tháng 3 và tháng 9. @58.91-63.72
+낭독: 학기를 마친 후에 각각 방학이 있는데, 초중고교의 경우 겨울 방학은 보통 12월 말에서 다음 해 1월 말까지, 여름 방학은 7월 말에서 8월 말까지이다. | Sau mỗi học kỳ có kỳ nghỉ; với trường tiểu học và trung học, nghỉ đông thường từ cuối tháng 12 đến cuối tháng 1 năm sau, nghỉ hè từ cuối tháng 7 đến cuối tháng 8. @64.28-77.81
+낭독: 중학교와 고등학교에 가기 위한 입학시험은 일찍이 무시험제로 전환된 반면 대학에 입학하기 위해서는 시험을 보게 된다. | Kỳ thi vào trung học cơ sở và phổ thông đã sớm chuyển sang chế độ không thi, còn vào đại học thì phải thi. @78.37-87.47
+낭독: 대학에 들어가기 위해서는 고등학교 내신 성적, 수학 능력 시험 성적이 필요하고 대학별로 치르는 논술 시험, 면접 등을 거쳐야 한다. | Để vào đại học cần có điểm học bạ cấp ba, điểm kỳ thi năng lực học tập (수능), và phải qua bài thi luận, phỏng vấn do từng trường tổ chức. @88.02-98.41
+낭독: 이를 위해 '입시 지옥'이라는 말이 생길 정도로 학교에서 많은 학습을 하고 있으며 치열한 경쟁에서 이기기 위해 대부분의 학생들은 학원, 개인 과외 등의 사교육을 더 받고 있다. | Vì thế học sinh học rất nhiều ở trường đến mức sinh ra cụm từ "địa ngục thi cử", và để thắng trong cuộc cạnh tranh khốc liệt, phần lớn học sinh còn học thêm ở trung tâm, gia sư riêng. @98.96-112.65
+낭독: 한국 교육에서는 학력을 중시하는 사회 분위기로 인해 입시 위주의 학교 교육이 이루어지고 사교육의 비중이 너무 커지는 것이 큰 문제라고 할 수 있다. | Vấn đề lớn của giáo dục Hàn Quốc là do không khí xã hội coi trọng học vấn, giáo dục ở trường chạy theo thi cử và tỷ trọng giáo dục tư nhân quá lớn. @113.21-124.58
+낭독: 최근에는 이러한 문제점에 대해 고민하고 진정한 교육을 하기 위해 대안 교육을 하는 학교들도 생기고 있다. | Gần đây cũng xuất hiện các trường giáo dục thay thế để trăn trở về những vấn đề này và thực hiện giáo dục đích thực. @125.12-132.90
+낭독: 한국의 교육은 '교육열은 있으나 교육은 없다'는 비판을 받기도 한다. | Giáo dục Hàn Quốc còn bị chỉ trích là "có nhiệt huyết giáo dục nhưng không có giáo dục". @133.46-138.83
+낭독: 올바른 교육을 위해 교육 제도가 계속 변화되고 있으나 여전히 개선해야 할 점도 많다. | Chế độ giáo dục vẫn đang thay đổi vì một nền giáo dục đúng đắn, nhưng vẫn còn nhiều điểm cần cải thiện. @139.38-146.22
+낭독: 앞으로 국민들의 교육열과 정부의 교육 정책이 조화를 이룬 바람직한 제도를 만들어 내는 것이 한국 교육의 과제라고 할 수 있다. | Nhiệm vụ của giáo dục Hàn Quốc là tạo ra một chế độ đúng đắn, hài hòa giữa nhiệt huyết giáo dục của người dân và chính sách giáo dục của chính phủ. @146.77-156.78

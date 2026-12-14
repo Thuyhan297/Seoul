@@ -1,0 +1,8 @@
+# Tên bài: V-2 들어가기 · 한석봉의 어머니
+# Mô tả: 서울대 한국어 5A · V-2 · Track 36 · Nghe: tin tức về khảo sát ý thức giáo dục
+
+남자: 이번 조사에서 70.9%의 국민들은 '대학을 반드시 다닐 필요는 없다'고 응답했습니다. | Trong cuộc khảo sát lần này, 70,9% người dân trả lời rằng "không nhất thiết phải học đại học". @0.80-8.36
+남자: 그런데 '내 자식'에 대해서 물으면 결과는 달라졌습니다. | Nhưng khi hỏi về "con của mình" thì kết quả lại khác. @8.73-13.23
+남자: 전체 응답자의 57.8%가 '내 자식은 대학을 졸업해야 한다'고 답했습니다. | 57,8% tổng số người trả lời cho rằng "con tôi phải tốt nghiệp đại học". @13.52-19.99
+남자: 또한 93.5%가 '출신 대학으로 능력을 평가하는 것이 바람직하지 않다'고 응답했지만, '내 자식'과 관계되면 역시 결과는 달라졌습니다. | Ngoài ra, 93,5% trả lời rằng "đánh giá năng lực qua trường đại học đã học là không nên", nhưng khi liên quan đến "con mình" thì kết quả cũng khác. @20.48-31.74
+남자: 응답자 중 71.7%는 '내 자식은 좋은 대학에 입학하기 바란다'고 응답했습니다. | 71,7% người trả lời nói "mong con tôi vào được trường đại học tốt". @32.18-39.28
