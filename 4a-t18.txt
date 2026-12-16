@@ -1,0 +1,12 @@
+# Tên bài: 2과 듣기 1 · 건강한 삶
+# Mô tả: 서울대 한국어 4A · 2과 · Track 18 · Nghe 1 · Gọi 119 hỏi bệnh viện mở cửa ngày nghỉ
+
+직원: 119입니다. 무엇을 도와 드릴까요? | 119 xin nghe. Tôi có thể giúp gì ạ? @7.80-10.40
+환자: 여보세요. 저, 몸이 안 좋은데 일요일이라 동네 병원이 문을 닫아서요. | Alô. Tôi không khỏe mà hôm nay chủ nhật nên phòng khám gần nhà đóng cửa. @11.00-17.50
+직원: 몸이 어떻게 안 좋으십니까? 증상을 말씀해 주세요. | Anh không khỏe thế nào ạ? Xin cho biết triệu chứng. @18.00-25.50
+환자: 아까부터 가슴이 답답해요. 숨 쉬기도 힘들고요. | Từ nãy tôi thấy tức ngực. Thở cũng khó. @26.10-30.40
+직원: 그러십니까? 그러면 내과를 가셔야 할 것 같습니다. 사시는 곳을 말씀해 주시면 휴일에 문을 여는 병원을 안내해 드리겠습니다. | Vậy ạ? Vậy có lẽ anh phải đi khám nội khoa. Anh cho biết nơi ở, tôi sẽ hướng dẫn bệnh viện mở cửa ngày nghỉ. @31.00-46.80
+환자: 강남구 신사동이에요. | Sinsa-dong, quận Gangnam. @47.40-49.70
+직원: 강남구 신사동요? 근처에 오늘 문을 연 병원이 세 곳이 있네요. | Sinsa-dong quận Gangnam ạ? Gần đó hôm nay có ba bệnh viện mở cửa. @50.20-59.40
+환자: 아, 그래요? 잘됐네요. 병원 전화번호 좀 알려 주세요. | À, vậy à? May quá. Cho tôi số điện thoại bệnh viện với. @59.90-65.30
+직원: 네, 병원 이름과 전화번호를 말씀드리겠습니다. 혹시 전화번호를 적으실 준비가 되셨습니까? | Vâng, tôi sẽ đọc tên và số điện thoại bệnh viện. Anh đã sẵn sàng ghi số chưa ạ? @65.80-74.00

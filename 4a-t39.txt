@@ -1,0 +1,16 @@
+# Tên bài: 4과 듣기 2 · 남자와 여자
+# Mô tả: 서울대 한국어 4A · 4과 · Track 39 · Nghe 2 · Cặp đôi vào nhà hàng quá đắt
+
+남자: 뭘 먹을까? 오늘 오랜만에 만났으니까 맛있는 거 먹자. | Ăn gì nhỉ? Hôm nay lâu rồi mới gặp, ăn món gì ngon đi. @10.90-15.90
+여자: 그래. 그런데 이 집 굉장히 좋아 보인다. 너무 비싼 거 아냐? | Ừ. Mà quán này trông sang quá. Không đắt quá chứ? @16.50-23.10
+남자: 괜찮아. 내가 살게. 걱정 말고 메뉴 골라 봐. | Không sao. Anh mời. Đừng lo, chọn món đi. @23.60-28.80
+여자: 어떡하지? 여긴 너무 비싸서 우리 수준에는 먹을 만한 게 없는데. | Làm sao đây? Ở đây đắt quá, với mình chẳng có món nào ăn nổi. @34.00-40.80
+남자: 다 맛있어 보이는데 왜 그래? 손님이 많아서 맛있을 거 같아 들어왔는데. 그러지 말고 골라 봐. | Món nào trông cũng ngon mà sao thế? Thấy đông khách chắc ngon nên mới vào. Đừng thế, chọn đi. @41.40-49.40
+여자: 아니, 그렇긴 한데 이거 봐. 너무 비싸. 정식 일 인분이 5만 원이나 하잖아. | Không, đúng là vậy nhưng nhìn này. Đắt quá. Một suất cơm phần tận 50.000 won. @50.00-58.50
+남자: 괜찮다니까. 모처럼 좋은 데 왔는데 왜 그래, 또? | Anh đã bảo không sao mà. Hiếm hoi mới đến chỗ sang, sao em lại thế? @59.10-63.90
+여자: 또라니? 너무 비싸니까 그렇지. | "Lại" là sao? Vì đắt quá nên em mới thế. @64.50-67.80
+남자: 내가 마음먹고 사겠다는데 왜 자꾸 그래? 벌써 들어왔는데 창피하게 다시 나갈 수도 없잖아. | Anh quyết tâm mời mà sao em cứ thế? Vào rồi, xấu hổ chẳng lẽ lại đi ra. @68.30-75.10
+여자: 뭐 어때? 다시 나가면 되지. 우리 결혼하려면 돈도 모아야 하는데 너 이렇게 기분 나는 대로 쓰다가는 돈을 모으기는커녕 오히려 이번 달 네 생활비도 모자랄 게 뻔해. | Có sao đâu? Đi ra là được. Mình muốn cưới thì phải để dành tiền, anh cứ tiêu theo hứng thế này thì không những không để dành được mà rõ ràng tiền sinh hoạt tháng này của anh cũng thiếu. @75.70-88.80
+남자: 그래도 메뉴판도 받았는데 어떻게 나가냐? | Nhưng nhận thực đơn rồi sao ra được? @89.30-92.90
+여자: 아직 시키지도 않았는데 뭘. 그러니까 미리 좀 찾아보고 오든지. 계획성 없이 그냥 오니까 이렇게 비싼 집에 들어오게 되잖아. | Đã gọi món đâu mà. Thế nên phải tìm hiểu trước rồi hãy đến chứ. Đi không có kế hoạch nên mới vào quán đắt thế này. @93.50-103.80
+남자: 너 정말 자꾸 이럴래? | Em cứ thế này mãi à? @104.40-106.10
