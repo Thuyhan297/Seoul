@@ -1,0 +1,9 @@
+# Tên bài: 8과 듣기 1 · 교통사고가 났다고요?
+# Mô tả: 서울대 한국어 3A · 8과 · Track 85 · Nghe 1 · Thông báo trên tàu điện ngầm (1 người)
+
+안내방송: 다음 역은 사당, 사당역입니다. 내리실 문은 오른쪽입니다. 계속해서 서울역, 상계로 가실 분은 4호선으로 갈아타시기 바랍니다. | Ga tiếp theo là Sadang, ga Sadang. Cửa xuống bên phải. Hành khách đi tiếp ga Seoul, Sanggye xin chuyển sang tuyến số 4. @7.47-24.40
+안내방송: 이번 역은 열차와 승강장 사이가 넓습니다. 내리실 때 조심하시기 바랍니다. | Ở ga này khoảng cách giữa tàu và sân ga rộng. Xin cẩn thận khi xuống tàu. @25.18-32.25
+안내방송: 오늘도 저희 서울 지하철을 이용해 주셔서 감사합니다. 승객 여러분, 요즘 문에 끼이는 사고가 자주 일어나고 있습니다. | Cảm ơn quý khách hôm nay đã sử dụng tàu điện ngầm Seoul. Thưa quý khách, dạo này thường xảy ra tai nạn bị kẹt cửa. @33.80-42.87
+안내방송: 열차를 타고 내리실 때에 무리하게 타거나 내리지 마시고 문에 기대지 말아 주십시오. | Khi lên xuống tàu xin đừng cố chen lên xuống và đừng dựa vào cửa. @43.46-50.03
+안내방송: 또 열차 안에 위험한 물건을 가지고 있는 사람이 있으면 즉시 직원에게 연락해 주십시오. 지하철 열차 안 비상 전화로 언제든지 통화하실 수 있습니다. | Ngoài ra nếu trên tàu có người mang vật nguy hiểm, xin liên hệ ngay với nhân viên. Quý khách có thể gọi bất cứ lúc nào bằng điện thoại khẩn cấp trên tàu. @50.59-62.16
+안내방송: 저희 서울 지하철은 승객 여러분의 안전과 행복을 위해 항상 최선을 다하겠습니다. 감사합니다. | Tàu điện ngầm Seoul luôn nỗ lực hết sức vì sự an toàn và hạnh phúc của quý khách. Xin cảm ơn. @62.73-70.94

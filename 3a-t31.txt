@@ -1,0 +1,8 @@
+# Tên bài: 3과 듣기 1 · 비가 이렇게 많이 올 줄 몰랐어요
+# Mô tả: 서울대 한국어 3A · 3과 · Track 31 · Nghe 1 · Bản tin dự báo thời tiết (1 người)
+
+기상캐스터: 내일의 날씨를 말씀드리겠습니다. 내일 서울의 날씨는 맑겠습니다. 서울 최저 기온은 21도, 최고 기온은 33도까지 올라가겠습니다. | Xin thông báo thời tiết ngày mai. Ngày mai Seoul trời nắng. Nhiệt độ thấp nhất ở Seoul là 21 độ, cao nhất lên tới 33 độ. @7.42-18.94
+기상캐스터: 부산은 아침에는 맑겠지만 오후부터 흐려져서 저녁에는 비가 조금 내리겠습니다. 아침 최저 23도, 낮 최고 28도가 되겠습니다. | Busan buổi sáng nắng nhưng từ chiều trời âm u, tối có mưa nhỏ. Thấp nhất buổi sáng 23 độ, cao nhất ban ngày 28 độ. @19.52-30.46
+기상캐스터: 다음은 광주입니다. 광주는 매우 덥고 바람이 없는 맑은 날씨가 되겠습니다. | Tiếp theo là Gwangju. Gwangju trời nắng, rất nóng và không có gió. @31.04-37.41
+기상캐스터: 제주도는 아침부터 흐리겠습니다. 저녁부터는 태풍 때문에 바람이 강하게 불고 비가 많이 내리겠습니다. | Đảo Jeju từ sáng trời âm u. Từ tối do bão nên gió thổi mạnh và mưa nhiều. @37.97-46.32
+기상캐스터: 이 태풍은 이번 주말쯤에 서울까지 올라오겠습니다. 태풍에 대한 준비를 하셔야겠습니다. 지금까지 내일의 날씨였습니다. | Cơn bão này sẽ lên tới Seoul vào khoảng cuối tuần này. Mọi người cần chuẩn bị đối phó với bão. Vừa rồi là bản tin thời tiết ngày mai. @46.90-57.01

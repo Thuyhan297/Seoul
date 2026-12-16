@@ -1,0 +1,9 @@
+# Tên bài: 7과 듣기 1 · 껐다가 다시 켜 보세요
+# Mô tả: 서울대 한국어 3A · 7과 · Track 74 · Nghe 1 · Nhân viên & trưởng phòng: máy photocopy lại hỏng
+
+직원: 과장님, 사무실 복사기가 또 고장 났어요. 며칠 전에도 고장 나서 수리 기사가 다녀갔는데 오늘 또 안 돼요. 회의 자료 복사해야 되는데 큰일이에요. | Trưởng phòng ơi, máy photocopy văn phòng lại hỏng rồi. Mấy hôm trước cũng hỏng, thợ sửa đã đến rồi mà hôm nay lại không chạy. Phải photo tài liệu họp mà gay quá. @5.10-19.64
+과장: 어디 좀 봐요. 전원을 한번 껐다가 켜 볼까요? 아, 저 안쪽에 종이가 걸려 있네요. | Đâu xem nào. Thử tắt nguồn rồi bật lại nhé? À, có giấy bị kẹt ở phía trong kia. @20.20-28.46
+직원: 네, 복사를 하면 종이가 자꾸 걸려요. | Vâng, hễ photo là giấy cứ bị kẹt. @29.02-32.88
+과장: 그럼 복사는 2층 사무실에 가서 해 오세요. | Vậy chị lên văn phòng tầng 2 photo nhé. @33.44-36.71
+직원: 네, 알겠습니다. 그런데 내일도 복사할 게 많은데 큰 고장이면 어떻게 하죠? | Vâng, tôi biết rồi. Mà mai cũng có nhiều thứ phải photo, nếu hỏng nặng thì làm sao ạ? @37.26-44.24
+과장: 내일 기사를 불러 보고 고치기 힘들다고 하면 1층 사무실도 새 복사기로 바꾸자고 해야겠어요. | Mai gọi thợ đến xem, nếu bảo khó sửa thì phải đề nghị đổi máy photocopy mới cho văn phòng tầng 1. @44.81-52.40

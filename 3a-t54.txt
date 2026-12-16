@@ -1,0 +1,14 @@
+# Tên bài: 5과 듣기 2 · 입어 보고 살걸 그랬어요
+# Mô tả: 서울대 한국어 3A · 5과 · Track 54 · Nghe 2 · Khiếu nại giao nhầm màu, xin hoàn tiền
+
+직원: 안녕하십니까? 고객님, 뭘 도와 드릴까요? | Xin chào quý khách, tôi có thể giúp gì ạ? @10.04-13.91
+손님: 얼마 전에 방송을 보고 바지를 샀는데요. 배송받은 바지가 방송에서 본 바지랑 색깔이 달라서요. | Mới đây tôi xem truyền hình rồi mua quần. Quần nhận được khác màu với quần thấy trên truyền hình. @14.46-22.23
+직원: 그러세요? 일주일 전에 보라색, 흰색, 회색 바지를 구입하셨지요? | Vậy ạ? Quý khách mua quần màu tím, trắng, xám một tuần trước phải không ạ? @22.79-28.75
+손님: 네? 보라색 바지요? 전 남색 바지를 주문했는데요. | Hả? Quần màu tím ạ? Tôi đặt quần màu xanh navy mà. @29.32-34.33
+직원: 잠시만 기다려 주세요. 바로 확인해 보겠습니다. 죄송합니다. 제품이 잘못 배송된 것 같습니다. 남색 바지로 바로 교환해 드리겠습니다. | Quý khách đợi một chút. Tôi kiểm tra ngay. Xin lỗi quý khách. Có vẻ sản phẩm bị giao nhầm. Tôi sẽ đổi ngay sang quần xanh navy ạ. @34.89-47.83
+손님: 저기, 잠깐만요. 그럼 또 며칠을 기다려야겠네요. 사지 말걸……. | Khoan đã. Thế lại phải đợi mấy ngày nữa nhỉ. Biết thế không mua… @48.39-55.55
+직원: 정말 죄송합니다. 최대한 빨리 교환해 드리겠습니다. | Thật sự xin lỗi quý khách. Chúng tôi sẽ đổi nhanh nhất có thể. @56.10-60.10
+손님: 근데 바지통도 좁고 너무 꽉 끼어서 불편하던데. 저 그냥 환불할게요. | Mà ống quần cũng hẹp, chật quá nên khó chịu. Tôi xin hoàn tiền luôn. @60.65-67.25
+직원: 네, 알겠습니다. 주문하신 상품은 착용 후에는 반품이 안 되는 상품입니다. 혹시 입고 나가신 적이 있으십니까? | Vâng, tôi hiểu rồi. Sản phẩm quý khách đặt sau khi mặc thì không trả lại được. Quý khách đã từng mặc ra ngoài chưa ạ? @67.80-77.06
+손님: 아니요, 없어요. | Không, chưa ạ. @77.62-79.34
+직원: 알겠습니다. 환불 처리해 드리겠습니다. | Vâng. Tôi sẽ làm thủ tục hoàn tiền cho quý khách. @79.89-83.19
