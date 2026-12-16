@@ -1,0 +1,15 @@
+# Tên bài: 15과 듣기 1 · 전기를 아껴 쓰지 않으면 안 돼요
+# Mô tả: 서울대 한국어 3B · 15과 · Track 63 · Nghe 1 · Hàng xóm tầng dưới báo nước rò từ trần nhà vệ sinh
+
+남자: 누구세요? | Ai đấy ạ? @7.60-11.40
+여자: 안녕하세요? 아래층에 사는 사람인데요. | Xin chào. Tôi là người sống ở tầng dưới. @12.00-15.60
+남자: 네, 무슨 일이세요? | Vâng, có việc gì vậy ạ? @18.10-20.10
+여자: 우리 집 화장실 천장에서 물이 새서 왔어요. 여기 화장실에 무슨 문제가 있는 것 같은데요. | Trần nhà vệ sinh nhà tôi bị rò nước nên tôi lên đây. Hình như nhà vệ sinh ở đây có vấn đề gì đó. @20.70-27.70
+남자: 우리 집 화장실은 아무 문제가 없는데요. 우리 집 문제가 아닐걸요. | Nhà vệ sinh nhà tôi không có vấn đề gì cả. Chắc không phải do nhà tôi đâu. @28.30-33.80
+여자: 혹시 하수구가 막힌 건 아닐까요? | Hay là ống thoát nước bị tắc? @34.40-38.00
+남자: 그러고 보니 요즘 물이 잘 안 내려가긴 했는데……. | Nghĩ lại thì dạo này nước cũng không thoát tốt lắm… @38.60-42.40
+여자: 와서 보시면 아시겠지만 천장에서 물이 뚝뚝 떨어져요. | Anh xuống xem là biết, nước từ trần nhỏ giọt tong tong. @43.00-47.90
+남자: 그 정도예요? 그러면 어떻게 하죠? | Đến mức đó à? Vậy phải làm sao ạ? @48.40-51.80
+여자: 수리 기사를 불러서 무슨 문제가 있는지 확인해 주세요. | Anh gọi thợ sửa đến kiểm tra xem có vấn đề gì giúp tôi. @52.40-56.80
+남자: 네, 그럼 바로 전화하겠습니다. 불편하게 해 드려서 죄송합니다. | Vâng, tôi sẽ gọi ngay. Xin lỗi vì đã làm phiền chị. @57.30-63.00
+여자: 아니에요. 그럴 수도 있죠. 그럼 부탁드립니다. | Không sao. Chuyện có thể xảy ra mà. Vậy nhờ anh nhé. @63.60-67.80
